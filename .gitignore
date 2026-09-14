@@ -1,0 +1,43 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Raw and processed data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Model/training checkpoints
+checkpoints/*
+!checkpoints/.gitkeep
+!checkpoints/.gitignore
+*.pt
+*.pth
+*.ckpt
+
+# Large data / generated files
+*.csv
+*.csv.gz
+*.feather
+*.parquet
+*.npy
+*.npz
+*.bin
+*.pkl
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

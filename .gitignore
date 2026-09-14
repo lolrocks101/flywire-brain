@@ -41,3 +41,5 @@ checkpoints/*
 Thumbs.db
 .vscode/
 .idea/
+
+data/flywire_test/*.download

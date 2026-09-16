@@ -1,0 +1,188 @@
+{
+  "experiment": {
+    "name": "flywire_topology_controlled_learning",
+    "version": "0.3_activity_matched",
+    "seed": 20260915,
+    "device": "cuda"
+  },
+  "dataset": {
+    "name": "FlyWire FAFB v783",
+    "num_neurons": 139144,
+    "num_structural_edges": 3732460,
+    "total_synapses": 50666648,
+    "num_samples": 1200,
+    "duration_ms": 100,
+    "num_input_neurons": 32,
+    "num_temporal_bins": 1
+  },
+  "topology_controls": {
+    "conditions": [
+      "flywire",
+      "naive_random",
+      "degree_preserved_random"
+    ],
+    "degree_preserved_swap_factor": 5.0,
+    "degree_preserved_file": "data\\processed\\flywire_degree_preserved_5x.npz",
+    "same_node_count": true,
+    "same_edge_count": true,
+    "same_base_weight_vector": true,
+    "same_final_weight_vector": false,
+    "flywire_weight_gain": 1.0,
+    "naive_random_weight_gain": 1.0,
+    "degree_preserved_weight_gain": 0.725,
+    "degree_preserved_gain_source": "independent_activity_matched_calibration",
+    "degree_preserved_gain_frozen": true
+  },
+  "neuron_model": {
+    "model": "LIF",
+    "tau_mem_ms": 20.0,
+    "v_rest": 0.0,
+    "v_reset": 0.0,
+    "v_threshold": 1.0,
+    "dt_ms": 1.0,
+    "refractory_steps": 2
+  },
+  "activity_calibration": {
+    "target": "recurrent_spike_count",
+    "degree_preserved_gain": 0.725,
+    "calibration_output": "data/processed/experiments/activity_matched_calibration.json",
+    "selection_method": "independent_prebenchmark_calibration",
+    "learning_performance_tuning": false
+  },
+  "synapse_model": {
+    "tau_exc_ms": 5.0,
+    "tau_inh_ms": 10.0,
+    "weight_formula": "GLOBAL_GAIN * syn_count / GLOBAL_SYNAPSE_RMS * NT_SIGN",
+    "global_gain": 2.45,
+    "global_synapse_rms": 23.43738,
+    "nt_signs": {
+      "ACH": 1.0,
+      "DA": 1.0,
+      "GABA": -1.0,
+      "GLUT": -1.0,
+      "SER": -1.0,
+      "OCT": -1.0
+    }
+  },
+  "task": {
+    "type": "controlled_spike_patterns",
+    "input_weight": 20.0,
+    "samples": 1200,
+    "train_samples": 800,
+    "validation_samples": 200,
+    "test_samples": 200,
+    "temporal_bins": 1,
+    "bin_size_ms": 10,
+    "readout_excludes_input_neurons": true
+  },
+  "readout": {
+    "type": "ridge_regression",
+    "alpha": 1.0,
+    "solver": "lsqr"
+  },
+  "simulation": {
+    "batch_size": 32,
+    "engine": "GPU sparse matrix multiplication",
+    "full_brain": true,
+    "python_per_edge_loop": false,
+    "per_millisecond_gpu_cpu_transfer": false
+  },
+  "topology_statistics": {
+    "FlyWire": {
+      "num_nodes": 139144,
+      "num_edges": 3732460,
+      "in_degree_mean": 26.824440867015465,
+      "in_degree_max": 6261,
+      "out_degree_mean": 26.824440867015465,
+      "out_degree_max": 6523
+    },
+    "Naive random": {
+      "num_nodes": 139144,
+      "num_edges": 3732460,
+      "in_degree_mean": 26.824440867015465,
+      "in_degree_max": 50,
+      "out_degree_mean": 26.824440867015465,
+      "out_degree_max": 54
+    },
+    "Degree-preserved": {
+      "num_nodes": 139144,
+      "num_edges": 3732460,
+      "in_degree_mean": 26.824440867015465,
+      "in_degree_max": 6261,
+      "out_degree_mean": 26.824440867015465,
+      "out_degree_max": 6523
+    }
+  },
+  "feature_shapes": {
+    "FlyWire": [
+      1200,
+      139112
+    ],
+    "Naive random": [
+      1200,
+      139112
+    ],
+    "Degree-preserved": [
+      1200,
+      139112
+    ]
+  },
+  "feature_nnz": {
+    "FlyWire": 25235757,
+    "Naive random": 4361,
+    "Degree-preserved": 30542184
+  },
+  "results": {
+    "FlyWire": {
+      "runtime_seconds": 32.56920230000105,
+      "total_spikes": 122848486,
+      "input_spikes": 69614,
+      "recurrent_spikes": 122778872,
+      "post_input_spikes": 122699643,
+      "active_neurons": 90366,
+      "active_fraction": 0.6494423043753234,
+      "max_spikes_per_neuron": 29,
+      "edge_traversals": 5651820264,
+      "excitatory_traversals": 3457907391,
+      "inhibitory_traversals": 2193912873,
+      "inhibitory_fraction": 0.38817810378267187,
+      "train_accuracy": 0.99625,
+      "validation_accuracy": 0.74,
+      "test_accuracy": 0.73
+    },
+    "Naive random": {
+      "runtime_seconds": 33.15680330000032,
+      "total_spikes": 104593,
+      "input_spikes": 47901,
+      "recurrent_spikes": 56692,
+      "post_input_spikes": 47345,
+      "active_neurons": 248,
+      "active_fraction": 0.0017823262231932387,
+      "max_spikes_per_neuron": 5,
+      "edge_traversals": 2879347,
+      "excitatory_traversals": 1781094,
+      "inhibitory_traversals": 1098253,
+      "inhibitory_fraction": 0.38142432989146496,
+      "train_accuracy": 0.62375,
+      "validation_accuracy": 0.505,
+      "test_accuracy": 0.505
+    },
+    "Degree-preserved": {
+      "runtime_seconds": 32.8101908000026,
+      "total_spikes": 121254415,
+      "input_spikes": 69126,
+      "recurrent_spikes": 121185289,
+      "post_input_spikes": 121167768,
+      "active_neurons": 74990,
+      "active_fraction": 0.5389380785373427,
+      "max_spikes_per_neuron": 22,
+      "edge_traversals": 6096579585,
+      "excitatory_traversals": 3729791063,
+      "inhibitory_traversals": 2366788522,
+      "inhibitory_fraction": 0.3882158001879016,
+      "train_accuracy": 1.0,
+      "validation_accuracy": 0.645,
+      "test_accuracy": 0.675
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "experiment": "degree_preserved_activity_match_calibration_corrected",
+  "seed": 20260915,
+  "num_samples": 1200,
+  "duration_ms": 100,
+  "num_input_neurons": 32,
+  "calibration_method": "explicit_degree_weight_scaling",
+  "flywire_reference": {
+    "gain_scale": 1.0,
+    "recurrent_spikes": 122776573,
+    "active_neurons": 90363,
+    "active_fraction": 0.6494207439774622,
+    "edge_traversals": 5651738164,
+    "excitatory_traversals": 3457857088,
+    "inhibitory_traversals": 2193881076,
+    "inhibitory_fraction": 0.3881781165968396,
+    "runtime_seconds": 32.977069200002006
+  },
+  "gain_grid": [
+    0.725,
+    0.73,
+    0.735
+  ],
+  "degree_preserved_results": [
+    {
+      "gain_scale": 0.725,
+      "recurrent_spikes": 121185289,
+      "active_neurons": 74990,
+      "active_fraction": 0.5389380785373427,
+      "edge_traversals": 6096579585,
+      "excitatory_traversals": 3729791063,
+      "inhibitory_traversals": 2366788522,
+      "inhibitory_fraction": 0.3882158001879016,
+      "runtime_seconds": 33.63786059999984,
+      "target_recurrent_spikes": 122776573,
+      "difference_spikes": -1591284,
+      "relative_difference": -0.012960811343056464,
+      "absolute_relative_difference": 0.012960811343056464
+    },
+    {
+      "gain_scale": 0.73,
+      "recurrent_spikes": 131078183,
+      "active_neurons": 75087,
+      "active_fraction": 0.5396351980681884,
+      "edge_traversals": 6466279582,
+      "excitatory_traversals": 3955583613,
+      "inhibitory_traversals": 2510695969,
+      "inhibitory_fraction": 0.3882751955218505,
+      "runtime_seconds": 33.45567750000191,
+      "target_recurrent_spikes": 122776573,
+      "difference_spikes": 8301610,
+      "relative_difference": 0.0676155865663395,
+      "absolute_relative_difference": 0.0676155865663395
+    },
+    {
+      "gain_scale": 0.735,
+      "recurrent_spikes": 136457506,
+      "active_neurons": 75768,
+      "active_fraction": 0.5445294083826827,
+      "edge_traversals": 6681475286,
+      "excitatory_traversals": 4087263661,
+      "inhibitory_traversals": 2594211625,
+      "inhibitory_fraction": 0.388269283946282,
+      "runtime_seconds": 33.644361200000276,
+      "target_recurrent_spikes": 122776573,
+      "difference_spikes": 13680933,
+      "relative_difference": 0.11142950699560575,
+      "absolute_relative_difference": 0.11142950699560575
+    }
+  ],
+  "best_match": {
+    "gain_scale": 0.725,
+    "recurrent_spikes": 121185289,
+    "active_neurons": 74990,
+    "active_fraction": 0.5389380785373427,
+    "edge_traversals": 6096579585,
+    "excitatory_traversals": 3729791063,
+    "inhibitory_traversals": 2366788522,
+    "inhibitory_fraction": 0.3882158001879016,
+    "runtime_seconds": 33.63786059999984,
+    "target_recurrent_spikes": 122776573,
+    "difference_spikes": -1591284,
+    "relative_difference": -0.012960811343056464,
+    "absolute_relative_difference": 0.012960811343056464
+  },
+  "target_tolerance": 0.05,
+  "within_tolerance": true
+}

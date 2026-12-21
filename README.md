@@ -65,3 +65,10 @@ The historical `connectome/test_stage*.py` files are standalone experiments
 with their own setup, often requiring real data or CUDA. Run individual modules
 from the repository root, e.g. `python -m connectome.test_synapse`.
 The scaffold and stage generators are unnecessary for a fresh checkout.
+
+Run `python -m connectome.test_stage6k_multi_sequence_temporal_computation`
+after preparing the inputs to check temporal discrimination on 100 CPU brains.
+Stage 6K now allows two recovery steps between pulses (onsets at steps 1, 4,
+and 7 with the default LIF parameters). Input energy and the nine steps after
+the last pulse are unchanged. Compare results using the same pulse spacing.
+All 15 pairs of the six three-symbol sequences must have distinct final states.

@@ -4,17 +4,15 @@ STAGE 6K - MULTI-SEQUENCE TEMPORAL CONNECTOME COMPUTATION
 Extends Stage 6J to multiple temporal sequences using the actual
 FlyWire FAFB connectome and the 100-brain engineered IBI architecture.
 
-Important:
-Different temporal histories are allowed to converge to the same final
-state. Therefore this test does NOT require every sequence to have a
-unique final state.
+Successive symbols are separated by the LIF refractory period. This lets
+either relay population respond again, including on repeated symbols.
 
 Required:
 - Equal-energy sequences of equal length
 - A/B distinction
 - AB vs BA temporal distinction
 - Six three-symbol sequences execute
-- At least 4/6 three-symbol sequences have distinct final states
+- All six three-symbol sequences have distinct final states
 - Reverse temporal pairs remain distinguishable
 - Actual FlyWire connectome activity
 - Activity outside injected relay population
@@ -31,6 +29,7 @@ computational connections. This is NOT a biological 100-fly connectome.
 """
 
 from dataclasses import dataclass
+from itertools import combinations
 from typing import Dict, List, Sequence, Tuple
 
 import torch
@@ -544,57 +543,26 @@ def run_sequence(
     activity_history: List[
         List[int]
     ] = []
+    # A pulse resets its relay neurons. Keep the ring running during
+    # recovery so the next symbol can drive either half of the relay.
+    recovery = system.brains[0].neurons.params.refractory_steps
 
-    # Present temporal sequence to Brain 0.
-    for symbol in sequence:
+    def advance(currents=None):
+        outputs = system.synchronous_step(external_currents=currents)
+        activity_history.append([
+            int(output[:RELAY_SIZE].sum().item()) for output in outputs
+        ])
 
-        channel = encoder.encode_symbol(
-            symbol
-        )
+    for index, symbol in enumerate(sequence):
+        if index:
+            for _ in range(recovery):
+                advance()
+        channel = encoder.encode_symbol(symbol)
+        advance({0: system.mapper.map_to_brain(channel, device="cpu")})
 
-        full_current = (
-            system.mapper.map_to_brain(
-                channel,
-                device="cpu",
-            )
-        )
-
-        outputs = system.synchronous_step(
-            external_currents={
-                0: full_current,
-            }
-        )
-
-        relay_counts = [
-            int(
-                output[
-                    :RELAY_SIZE
-                ].sum().item()
-            )
-            for output in outputs
-        ]
-
-        activity_history.append(
-            relay_counts
-        )
-
-    # Continue network evolution after stimulus.
+    # Keep the original observation window after the final stimulus.
     for _ in range(9):
-
-        outputs = system.synchronous_step()
-
-        relay_counts = [
-            int(
-                output[
-                    :RELAY_SIZE
-                ].sum().item()
-            )
-            for output in outputs
-        ]
-
-        activity_history.append(
-            relay_counts
-        )
+        advance()
 
     signature = full_system_signature(
         system
@@ -866,88 +834,12 @@ def test_three_symbol_temporal_discrimination(
 
         signatures[name] = signature
 
-    unique_signatures = {
-        signature
-        for signature in signatures.values()
-    }
-
-    unique_count = len(
-        unique_signatures
-    )
-
-    # Do not require all six final states to be unique.
-    #
-    # Dynamical systems can legitimately converge after different
-    # temporal histories.
-    #
-    # Reverse temporal pairs are tested independently below.
-
-    assert unique_count >= 4, (
-        "Too many three-symbol sequences "
-        "converged to identical final states. "
-        f"Unique states: {unique_count} / 6"
-    )
-
-    print(
-        "[PASS] Multi-sequence temporal computation "
-        f"produces {unique_count}/6 distinct "
-        "final states"
-    )
-
-    if unique_count < 6:
-
-        print(
-            "       [INFO] Some different temporal "
-            "histories converge to the same final state."
-        )
+    test_temporal_sequence_separation(signatures)
+    print(f"[PASS] {len(signatures)}/6 distinct three-symbol final states")
 
     return signatures
 
 
-# ======================================================================
-# COLLISION REPORT
-# ======================================================================
-
-def report_signature_collisions(
-    signatures: Dict,
-) -> None:
-
-    groups = {}
-
-    for name, signature in signatures.items():
-
-        groups.setdefault(
-            signature,
-            [],
-        ).append(name)
-
-    collision_groups = [
-        names
-        for names in groups.values()
-        if len(names) > 1
-    ]
-
-    if not collision_groups:
-
-        print(
-            "[INFO] No final-state convergence "
-            "among the three-symbol sequences."
-        )
-
-        return
-
-    print(
-        "[INFO] Final-state convergence groups:"
-    )
-
-    for names in collision_groups:
-
-        print(
-            "       " + " = ".join(names)
-        )
-
-
-# ======================================================================
 # REVERSE TEMPORAL PAIRS
 # ======================================================================
 
@@ -985,66 +877,15 @@ def test_temporal_sequence_separation(
     signatures: Dict,
 ) -> None:
 
-    names = list(
-        signatures.keys()
+    pairs = list(combinations(signatures, 2))
+    collisions = [
+        (left, right) for left, right in pairs
+        if not signatures_different(signatures[left], signatures[right])
+    ]
+    assert len(pairs) == 15 and not collisions, (
+        f"Expected 15 distinct pairs, checked {len(pairs)}, collisions: {collisions}"
     )
-
-    separated_pairs = 0
-    total_pairs = 0
-
-    collision_pairs = []
-
-    for i in range(len(names)):
-
-        for j in range(
-            i + 1,
-            len(names),
-        ):
-
-            total_pairs += 1
-
-            left = signatures[
-                names[i]
-            ]
-
-            right = signatures[
-                names[j]
-            ]
-
-            if signatures_different(
-                left,
-                right,
-            ):
-
-                separated_pairs += 1
-
-            else:
-
-                collision_pairs.append(
-                    (
-                        names[i],
-                        names[j],
-                    )
-                )
-
-    print(
-        "[PASS] Temporal sequence separation "
-        f"evaluated: {separated_pairs}/"
-        f"{total_pairs} pairs have distinct "
-        "final states"
-    )
-
-    if collision_pairs:
-
-        print(
-            "[INFO] Convergent final-state pairs:"
-        )
-
-        for left, right in collision_pairs:
-
-            print(
-                f"       {left} = {right}"
-            )
+    print("[PASS] 15/15 three-symbol pairs have distinct final states")
 
 
 # ======================================================================
@@ -1289,25 +1130,12 @@ def main() -> None:
         )
     )
 
-    report_signature_collisions(
-        three_symbol_signatures
-    )
-
     print()
     print(
         "Testing reverse temporal order..."
     )
 
     test_reverse_temporal_pairs(
-        three_symbol_signatures
-    )
-
-    print()
-    print(
-        "Testing pairwise temporal separation..."
-    )
-
-    test_temporal_sequence_separation(
         three_symbol_signatures
     )
 
@@ -1384,7 +1212,7 @@ def main() -> None:
     )
 
     print(
-        "  Convergence explicitly reported: YES"
+        "  All three-symbol pairs distinct: YES"
     )
 
     print(

@@ -17,14 +17,14 @@ import torch
 from connectome import loader, graph, preprocessing
 
 
-def main():
+def main(raw_dir="data/raw"):
     os.makedirs("data/processed", exist_ok=True)
 
     print("=" * 70)
     print("LOADING RAW TABLES")
     print("=" * 70)
     t0 = time.perf_counter()
-    tables = loader.load_all()
+    tables = loader.load_all(raw_dir)
     t1 = time.perf_counter()
     for name, df in tables.items():
         print(f"  {name:15s} {df.shape[0]:>10,} rows   columns={list(df.columns)}")

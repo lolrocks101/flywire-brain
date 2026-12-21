@@ -6,3 +6,8 @@ matplotlib
 tqdm
 psutil
 pyarrow
+# Install a platform-appropriate PyTorch build. For CUDA, follow the command
+# in README.md; this unpinned dependency keeps CPU/OS-specific wheels usable.
+torch
+pytest
+scikit-learn

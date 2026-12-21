@@ -3,7 +3,7 @@ setup_scaffold.py
 Run this from inside your flywire-brain project folder:
     python setup_scaffold.py
 Creates the Stage 0 folder structure and stub module files.
-Safe to re-run - will overwrite stub files with identical content.
+Only creates missing files. Existing implementations are preserved.
 """
 import os
 
@@ -53,7 +53,9 @@ for relpath, content in files.items():
     d = os.path.dirname(relpath)
     if d:
         os.makedirs(d, exist_ok=True)
-    with open(relpath, 'w', encoding='utf-8') as f:
+    if os.path.lexists(relpath):
+        continue
+    with open(relpath, 'x', encoding='utf-8') as f:
         f.write(content)
     created_files.append(relpath)
 

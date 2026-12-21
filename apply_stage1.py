@@ -2,7 +2,7 @@
 apply_stage1.py
 Run this from inside your flywire-brain project folder:
     python apply_stage1.py
-Overwrites connectome/loader.py, connectome/graph.py,
+Creates missing copies of connectome/loader.py, connectome/graph.py,
 connectome/preprocessing.py with the real Stage 1 implementation,
 and writes test_stage1.py to run it against your actual data.
 """
@@ -18,7 +18,9 @@ for relpath, content in files.items():
     d = os.path.dirname(relpath)
     if d:
         os.makedirs(d, exist_ok=True)
-    with open(relpath, 'w', encoding='utf-8') as f:
+    if os.path.lexists(relpath):
+        continue
+    with open(relpath, 'x', encoding='utf-8') as f:
         f.write(content)
     print('wrote', relpath)
 

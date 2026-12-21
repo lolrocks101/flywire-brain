@@ -6,6 +6,23 @@ checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain
 experiments and learning benchmarks live in `brain/`, `connectome/` and
 `experiments/`. The single-brain training dispatcher is still a scaffold.
 
+## Stage 9 · Persistent learning and routing
+
+Four FlyWire brains now retain synaptic changes across trials. We tested
+frozen connections, Hebbian updates, reward-modulated updates and reward
+updates with learned routing. Each model used the same frozen readouts.
+All 12 checkpoints reproduced their probe predictions exactly after reload.
+
+![Held-out recall and XOR by length. The frozen model led on recall at every length.](results/stage9/learning.png)
+
+At 33 bits, reward modulation raised mean XOR accuracy from 48.4% frozen
+to 54.7%, but recall fell from 57.0% to 52.9%. Learning routes produced
+no consistent advantage over reward modulation alone across three seeds.
+
+![Learned shares of outgoing traffic from each source brain to the other three destinations. The preferred routes varied across seeds.](results/stage9/routes.png)
+
+[Accuracy tables and routing weights](results/stage9/README.md) · [Stage 9 protocol and checkpoint loading](STAGE9.md)
+
 ## Stage 8 · Longer memory and adaptive communication
 
 How long can a network remember the first bit while new bits keep arriving?

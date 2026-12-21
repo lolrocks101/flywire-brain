@@ -1,0 +1,754 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "neurons": 139144,
+  "edges": 3656481,
+  "hashes": {
+    "connections_princeton.csv.gz": "445f996bf6c4b1803b9ba186189138a3061ff8623aa94c0abcf38af30a5bd48b",
+    "consolidated_cell_types.csv.gz": "8aba246d71dc40361677493629972ce3883048c3d02010adc42bda22962a1a2d"
+  },
+  "copies": 4,
+  "train": 128,
+  "test": 128,
+  "runs": [
+    {
+      "seed": 17,
+      "mode": "Single",
+      "head": "Linear",
+      "length": 9,
+      "recall": 0.9765625,
+      "xor": 0.421875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Single",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.734375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Single",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.9140625,
+      "xor": 0.6015625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Single",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.9453125,
+      "xor": 0.640625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Single",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.6640625,
+      "xor": 0.546875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Single",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.59375,
+      "xor": 0.46875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Disconnected",
+      "head": "Linear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.484375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Disconnected",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 0.9921875,
+      "xor": 0.6640625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Disconnected",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.9296875,
+      "xor": 0.515625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Disconnected",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.9296875,
+      "xor": 0.640625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Disconnected",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.6796875,
+      "xor": 0.46875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Disconnected",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.6875,
+      "xor": 0.546875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Fixed",
+      "head": "Linear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.53125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Fixed",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.703125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Fixed",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.875,
+      "xor": 0.546875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Fixed",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.859375,
+      "xor": 0.5625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Fixed",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.7421875,
+      "xor": 0.46875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Fixed",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.65625,
+      "xor": 0.5078125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "Adaptive",
+      "head": "Linear",
+      "length": 9,
+      "recall": 0.984375,
+      "xor": 0.578125,
+      "mean_abs_gain_change": 6.240322113037109,
+      "mean_abs_feature_delta_vs_fixed": 0.005038238130509853
+    },
+    {
+      "seed": 17,
+      "mode": "Adaptive",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.703125,
+      "mean_abs_gain_change": 6.240322113037109,
+      "mean_abs_feature_delta_vs_fixed": 0.005038238130509853
+    },
+    {
+      "seed": 17,
+      "mode": "Adaptive",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.8359375,
+      "xor": 0.5390625,
+      "mean_abs_gain_change": 6.240322113037109,
+      "mean_abs_feature_delta_vs_fixed": 0.005038238130509853
+    },
+    {
+      "seed": 17,
+      "mode": "Adaptive",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.8671875,
+      "xor": 0.515625,
+      "mean_abs_gain_change": 6.240322113037109,
+      "mean_abs_feature_delta_vs_fixed": 0.005038238130509853
+    },
+    {
+      "seed": 17,
+      "mode": "Adaptive",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.6640625,
+      "xor": 0.5,
+      "mean_abs_gain_change": 6.240322113037109,
+      "mean_abs_feature_delta_vs_fixed": 0.005038238130509853
+    },
+    {
+      "seed": 17,
+      "mode": "Adaptive",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.6640625,
+      "xor": 0.4453125,
+      "mean_abs_gain_change": 6.240322113037109,
+      "mean_abs_feature_delta_vs_fixed": 0.005038238130509853
+    },
+    {
+      "seed": 17,
+      "mode": "LSTM",
+      "head": "LSTM",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 1.0
+    },
+    {
+      "seed": 17,
+      "mode": "LSTM",
+      "head": "LSTM",
+      "length": 17,
+      "recall": 1.0,
+      "xor": 1.0
+    },
+    {
+      "seed": 17,
+      "mode": "LSTM",
+      "head": "LSTM",
+      "length": 33,
+      "recall": 1.0,
+      "xor": 1.0
+    },
+    {
+      "seed": 29,
+      "mode": "Single",
+      "head": "Linear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.5234375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Single",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.6484375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Single",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.890625,
+      "xor": 0.4921875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Single",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.890625,
+      "xor": 0.421875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Single",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.515625,
+      "xor": 0.4375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Single",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.578125,
+      "xor": 0.4765625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Disconnected",
+      "head": "Linear",
+      "length": 9,
+      "recall": 0.9921875,
+      "xor": 0.4375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Disconnected",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 0.9765625,
+      "xor": 0.546875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Disconnected",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.8046875,
+      "xor": 0.4921875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Disconnected",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.8359375,
+      "xor": 0.546875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Disconnected",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.5703125,
+      "xor": 0.4921875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Disconnected",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.5625,
+      "xor": 0.4453125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Fixed",
+      "head": "Linear",
+      "length": 9,
+      "recall": 0.9921875,
+      "xor": 0.4765625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Fixed",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.546875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Fixed",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.875,
+      "xor": 0.4921875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Fixed",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.8984375,
+      "xor": 0.4375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Fixed",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.625,
+      "xor": 0.5,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Fixed",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.609375,
+      "xor": 0.53125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 29,
+      "mode": "Adaptive",
+      "head": "Linear",
+      "length": 9,
+      "recall": 0.9921875,
+      "xor": 0.5859375,
+      "mean_abs_gain_change": 6.246564865112305,
+      "mean_abs_feature_delta_vs_fixed": 0.005615543574094772
+    },
+    {
+      "seed": 29,
+      "mode": "Adaptive",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 0.9921875,
+      "xor": 0.65625,
+      "mean_abs_gain_change": 6.246564865112305,
+      "mean_abs_feature_delta_vs_fixed": 0.005615543574094772
+    },
+    {
+      "seed": 29,
+      "mode": "Adaptive",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.828125,
+      "xor": 0.515625,
+      "mean_abs_gain_change": 6.246564865112305,
+      "mean_abs_feature_delta_vs_fixed": 0.005615543574094772
+    },
+    {
+      "seed": 29,
+      "mode": "Adaptive",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.7890625,
+      "xor": 0.484375,
+      "mean_abs_gain_change": 6.246564865112305,
+      "mean_abs_feature_delta_vs_fixed": 0.005615543574094772
+    },
+    {
+      "seed": 29,
+      "mode": "Adaptive",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.65625,
+      "xor": 0.5234375,
+      "mean_abs_gain_change": 6.246564865112305,
+      "mean_abs_feature_delta_vs_fixed": 0.005615543574094772
+    },
+    {
+      "seed": 29,
+      "mode": "Adaptive",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.6640625,
+      "xor": 0.5390625,
+      "mean_abs_gain_change": 6.246564865112305,
+      "mean_abs_feature_delta_vs_fixed": 0.005615543574094772
+    },
+    {
+      "seed": 29,
+      "mode": "LSTM",
+      "head": "LSTM",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.9765625
+    },
+    {
+      "seed": 29,
+      "mode": "LSTM",
+      "head": "LSTM",
+      "length": 17,
+      "recall": 1.0,
+      "xor": 0.9765625
+    },
+    {
+      "seed": 29,
+      "mode": "LSTM",
+      "head": "LSTM",
+      "length": 33,
+      "recall": 0.5546875,
+      "xor": 0.515625
+    },
+    {
+      "seed": 43,
+      "mode": "Single",
+      "head": "Linear",
+      "length": 9,
+      "recall": 0.96875,
+      "xor": 0.3828125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Single",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 0.9609375,
+      "xor": 0.6640625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Single",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.828125,
+      "xor": 0.4375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Single",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.84375,
+      "xor": 0.5234375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Single",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.671875,
+      "xor": 0.515625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Single",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.7109375,
+      "xor": 0.5625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Disconnected",
+      "head": "Linear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.421875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Disconnected",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.671875,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Disconnected",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.9140625,
+      "xor": 0.4375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Disconnected",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.8984375,
+      "xor": 0.5078125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Disconnected",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.7421875,
+      "xor": 0.5234375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Disconnected",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.6875,
+      "xor": 0.53125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Fixed",
+      "head": "Linear",
+      "length": 9,
+      "recall": 0.9921875,
+      "xor": 0.4140625,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Fixed",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.53125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Fixed",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.828125,
+      "xor": 0.5078125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Fixed",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.8359375,
+      "xor": 0.5078125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Fixed",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.5703125,
+      "xor": 0.484375,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Fixed",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.6171875,
+      "xor": 0.4453125,
+      "mean_abs_gain_change": 0.0
+    },
+    {
+      "seed": 43,
+      "mode": "Adaptive",
+      "head": "Linear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.5234375,
+      "mean_abs_gain_change": 6.194738388061523,
+      "mean_abs_feature_delta_vs_fixed": 0.004959883168339729
+    },
+    {
+      "seed": 43,
+      "mode": "Adaptive",
+      "head": "Nonlinear",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 0.5859375,
+      "mean_abs_gain_change": 6.194738388061523,
+      "mean_abs_feature_delta_vs_fixed": 0.004959883168339729
+    },
+    {
+      "seed": 43,
+      "mode": "Adaptive",
+      "head": "Linear",
+      "length": 17,
+      "recall": 0.890625,
+      "xor": 0.515625,
+      "mean_abs_gain_change": 6.194738388061523,
+      "mean_abs_feature_delta_vs_fixed": 0.004959883168339729
+    },
+    {
+      "seed": 43,
+      "mode": "Adaptive",
+      "head": "Nonlinear",
+      "length": 17,
+      "recall": 0.90625,
+      "xor": 0.5859375,
+      "mean_abs_gain_change": 6.194738388061523,
+      "mean_abs_feature_delta_vs_fixed": 0.004959883168339729
+    },
+    {
+      "seed": 43,
+      "mode": "Adaptive",
+      "head": "Linear",
+      "length": 33,
+      "recall": 0.7421875,
+      "xor": 0.5234375,
+      "mean_abs_gain_change": 6.194738388061523,
+      "mean_abs_feature_delta_vs_fixed": 0.004959883168339729
+    },
+    {
+      "seed": 43,
+      "mode": "Adaptive",
+      "head": "Nonlinear",
+      "length": 33,
+      "recall": 0.6875,
+      "xor": 0.5625,
+      "mean_abs_gain_change": 6.194738388061523,
+      "mean_abs_feature_delta_vs_fixed": 0.004959883168339729
+    },
+    {
+      "seed": 43,
+      "mode": "LSTM",
+      "head": "LSTM",
+      "length": 9,
+      "recall": 1.0,
+      "xor": 1.0
+    },
+    {
+      "seed": 43,
+      "mode": "LSTM",
+      "head": "LSTM",
+      "length": 17,
+      "recall": 1.0,
+      "xor": 1.0
+    },
+    {
+      "seed": 43,
+      "mode": "LSTM",
+      "head": "LSTM",
+      "length": 33,
+      "recall": 1.0,
+      "xor": 0.9921875
+    }
+  ]
+}

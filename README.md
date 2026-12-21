@@ -6,6 +6,23 @@ checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain
 experiments and learning benchmarks live in `brain/`, `connectome/` and
 `experiments/`. The single-brain training dispatcher is still a scaffold.
 
+## Stage 8 · Longer memory and adaptive communication
+
+How long can a network remember the first bit while new bits keep arriving?
+We tested three sequence lengths on the real FlyWire graph, comparing one
+brain with four disconnected brains, a fixed ring, and a ring whose links
+adapt to spikes within each trial.
+
+![First-bit recall and endpoint XOR accuracy at 9, 17 and 33 bits. Recall declined with length across all FlyWire variants.](results/stage8/memory.png)
+
+At nine bits, a nonlinear readout raised single-brain XOR accuracy from
+44.3% to 68.2%. At 33 bits, all FlyWire models were near chance on XOR.
+The adaptive ring with a linear readout averaged 68.8% recall at 33 bits
+versus 64.6% for the fixed ring and 85.2% for the LSTM. The adaptive gain
+varied widely across three seeds, so the result is preliminary.
+
+[Accuracy tables and paired comparisons](results/stage8/README.md) · [Stage 8 protocol](STAGE8.md)
+
 ## Stage 7 · FlyWire vs conventional AI
 
 Seven models classified the same synthetic binary sequences. Across delayed

@@ -1,11 +1,19 @@
 import gzip
 
 import pandas as pd
+import pytest
 import torch
 
 from connectome import test_synapse, test_synaptic_state
 from connectome.loader import DEFAULT_FILENAMES
 from main import main
+
+
+def test_loader_modules_import_from_repo_root():
+    from connectome import test_flywire_loader, test_sparse_connectome
+
+    assert callable(test_flywire_loader.main)
+    assert callable(test_sparse_connectome.main)
 
 
 def test_stage2():
@@ -43,6 +51,19 @@ def test_stage1(tmp_path, monkeypatch):
         with gzip.open(DEFAULT_FILENAMES[key], "wt") as stream:
             stream.write(content)
     assert main(["check-data", "--data-dir", "."]) == 0
+    prepare = ["prepare-tests", "--data-dir", "."]
+    assert main(prepare) == 0
+    assert main(prepare) == 0
+    inputs = tmp_path / "data/flywire_test"
+    connections = inputs / "connections_princeton.download"
+    cell_types = inputs / "consolidated_cell_types.download"
+    assert connections.read_bytes() == (tmp_path / DEFAULT_FILENAMES["connections"]).read_bytes()
+    assert cell_types.read_bytes() == (tmp_path / DEFAULT_FILENAMES["cell_types"]).read_bytes()
+    cell_types.write_bytes(b"other export")
+    with pytest.raises(SystemExit) as error:
+        main(prepare)
+    assert error.value.code == 2
+    assert cell_types.read_bytes() == b"other export"
     assert main(["stage1", "--data-dir", "."]) == 0
     graph = torch.load("data/processed/connectome_graph.pt", weights_only=True)
     assert graph["root_ids"].tolist() == [a, b]

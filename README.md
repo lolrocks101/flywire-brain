@@ -55,6 +55,12 @@ GitHub Actions compiles tracked Python sources and runs the CPU suite in
 and checks graph and metadata alignment, input handling, neuron firing and
 synaptic dynamics. No downloads or GPU are needed after dependency installation.
 
+Run `python main.py prepare-tests` from the repository root before the standalone
+tests. It accepts the same `--data-dir PATH` option and copies the compressed
+connections and cell-type files to the ignored `data/flywire_test/` directory
+with their legacy `.download` names. It refuses to overwrite different files.
+Check the loader with `python -m connectome.test_flywire_loader`.
+
 The historical `connectome/test_stage*.py` files are standalone experiments
 with their own setup, often requiring real data or CUDA. Run individual modules
 from the repository root, e.g. `python -m connectome.test_synapse`.

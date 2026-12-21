@@ -599,9 +599,8 @@ def allocate_bias_sources(
     """
     Bias sources are hosted in free brains.
 
-    One bias source channel can drive at most eight gates.
-
-    Each bias source therefore has <= 8 outgoing IBI edges.
+    Give each gate a separately timed bias channel. Each bank drives
+    at most eight gates.
     """
 
     occupied_brains = set(
@@ -631,20 +630,8 @@ def allocate_bias_sources(
 
     sources = []
 
-    for i in range(required):
-
-        brain = free_brains[i]
-
-        local_channel = (
-            50 + i
-        )
-
-        sources.append(
-            channel_id(
-                brain,
-                local_channel,
-            )
-        )
+    for i in range(num_gates):
+        sources.append(channel_id(free_brains[i // 8], 50 + i % 8))
 
     return sources
 
@@ -757,7 +744,7 @@ def build_scaling_circuit(
 
             bias_source = (
                 bias_sources[
-                    gate_index // 8
+                    gate_index
                 ]
             )
 
@@ -996,6 +983,21 @@ def validate_functional_fanout(
 # RUN ONE CIRCUIT
 # ============================================================================
 
+def source_schedule(circuit, input_pattern):
+    """Align leaf and bias pulses with incoming results, two steps per NAND."""
+    leaves = dict(zip(circuit.input_channels, input_pattern, strict=True))
+    schedule = {}
+    for gate in circuit.gates:
+        step = 1 + 2 * (gate.depth - 1)
+        pulses = schedule.setdefault(step, [])
+        pulses.append(gate.bias_source)
+        # Odd leaves bypass earlier levels and must wait for their sibling.
+        for channel in (gate.input_a, gate.input_b):
+            if leaves.get(channel):
+                pulses.append(channel)
+    return schedule
+
+
 def run_circuit(
     circuit: ScalingCircuit,
     gpu_connectome: GPUConnectome,
@@ -1026,56 +1028,7 @@ def run_circuit(
     )
 
     # --------------------------------------------------------------
-    # Input spikes at t1.
-    # --------------------------------------------------------------
-
-    for value, channel in zip(
-        input_pattern,
-        circuit.input_channels,
-    ):
-
-        if value:
-
-            brain = channel_brain(
-                channel
-            )
-
-            local = channel_local(
-                channel
-            )
-
-            external[
-                local,
-                brain
-            ] = SOURCE_CURRENT
-
-    # --------------------------------------------------------------
-    # Bias source spikes at t1.
-    #
-    # Every gate receives its bias through a dedicated delay path.
-    # --------------------------------------------------------------
-
-    bias_sources = sorted(
-        set(
-            gate.bias_source
-            for gate in circuit.gates
-        )
-    )
-
-    for channel in bias_sources:
-
-        brain = channel_brain(
-            channel
-        )
-
-        local = channel_local(
-            channel
-        )
-
-        external[
-            local,
-            brain
-        ] = SOURCE_CURRENT
+    schedule = source_schedule(circuit, input_pattern)
 
     pending_ibi = torch.zeros(
         NUM_BRAINS
@@ -1102,19 +1055,9 @@ def run_circuit(
         SIM_STEPS + 1,
     ):
 
-        if step == 1:
-
-            current_external = (
-                external
-            )
-
-        else:
-
-            current_external = (
-                torch.zeros_like(
-                    external
-                )
-            )
+        current_external = external.zero_()
+        for channel in schedule.get(step, ()):
+            current_external[channel_local(channel), channel_brain(channel)] = SOURCE_CURRENT
 
         ibi_current = torch.zeros_like(
             external
@@ -1228,19 +1171,9 @@ def run_circuit(
         SIM_STEPS + 1,
     ):
 
-        if step == 1:
-
-            current_external = (
-                external
-            )
-
-        else:
-
-            current_external = (
-                torch.zeros_like(
-                    external
-                )
-            )
+        current_external = external.zero_()
+        for channel in schedule.get(step, ()):
+            current_external[channel_local(channel), channel_brain(channel)] = SOURCE_CURRENT
 
         ibi_current = torch.zeros_like(
             external

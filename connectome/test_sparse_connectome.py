@@ -3,7 +3,10 @@ from pathlib import Path
 
 import numpy as np
 
-from sparse_connectome import SparseFlyWireConnectome
+if __package__:
+    from .sparse_connectome import SparseFlyWireConnectome
+else:
+    from sparse_connectome import SparseFlyWireConnectome
 
 
 ROOT = Path(__file__).resolve().parents[1]

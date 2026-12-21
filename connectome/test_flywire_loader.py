@@ -1,6 +1,9 @@
 from pathlib import Path
 
-from flywire_loader import FlyWireConnectome
+if __package__:
+    from .flywire_loader import FlyWireConnectome
+else:
+    from flywire_loader import FlyWireConnectome
 
 
 ROOT = Path(__file__).resolve().parents[1]

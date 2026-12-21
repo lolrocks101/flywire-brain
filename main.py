@@ -1,7 +1,9 @@
 """Run FlyWire preprocessing and CPU validation from the repository root."""
 import argparse
 import csv
+import filecmp
 import gzip
+import shutil
 from pathlib import Path
 import zlib
 
@@ -31,6 +33,22 @@ def check_data(directory):
     return errors
 
 
+def prepare_tests(directory):
+    from connectome.loader import DEFAULT_FILENAMES
+
+    target = Path("data/flywire_test")
+    target.mkdir(parents=True, exist_ok=True)
+    for key in ("connections", "cell_types"):
+        source = directory / DEFAULT_FILENAMES[key]
+        dest = target / (source.name.removesuffix(".csv.gz") + ".download")
+        if dest.exists():
+            if not filecmp.cmp(source, dest, shallow=False):
+                raise FileExistsError(f"Different data already exists at {dest}")
+            continue
+        with source.open("rb") as src, dest.open("xb") as dst:
+            shutil.copyfileobj(src, dst)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -39,6 +57,7 @@ def main(argv=None):
     for name, help_text in [
         ("check-data", "check four gzip headers and first records"),
         ("stage1", "build graph and metadata in data/processed"),
+        ("prepare-tests", "copy the two exports used by standalone experiments"),
     ]:
         command = commands.add_parser(name, help=help_text)
         command.add_argument("--data-dir", type=Path, default=Path("data/raw"))
@@ -56,7 +75,13 @@ def main(argv=None):
             print(*errors, sep="\\n")
             print("See README.md for the four required FAFB v783 exports.")
             return 2
-        if args.command == "stage1":
+        if args.command == "prepare-tests":
+            try:
+                prepare_tests(args.data_dir)
+            except OSError as exc:
+                parser.error(str(exc))
+            print("Standalone test inputs ready in data/flywire_test")
+        elif args.command == "stage1":
             from test_stage1 import main as build_graph
             build_graph(args.data_dir)
         else:

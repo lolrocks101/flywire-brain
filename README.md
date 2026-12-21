@@ -1,5 +1,15 @@
 # FlyWire Artificial Brain Project
 
+## Stage 7 · FlyWire vs conventional AI
+
+[Benchmark results](results/stage7/README.md) · [Protocol and reproduction](STAGE7.md)
+
+Compare the single and 100-brain FlyWire reservoirs with a rewired control,
+echo state network, MLP, LSTM and Transformer on the same held-out sequences.
+The GPU benchmark measures accuracy, low-data performance, robustness,
+inference time and estimated energy. The older training roadmap uses a
+different stage numbering scheme.
+
 This research project builds a sparse spiking network from the FlyWire
 *Drosophila melanogaster* connectome. Stage 1 prepares the graph and Stage 2
 checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain

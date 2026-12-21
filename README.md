@@ -1,20 +1,32 @@
 # FlyWire Artificial Brain Project
 
-## Stage 7 · FlyWire vs conventional AI
-
-[Benchmark results](results/stage7/README.md) · [Protocol and reproduction](STAGE7.md)
-
-Compare the single and 100-brain FlyWire reservoirs with a rewired control,
-echo state network, MLP, LSTM and Transformer on the same held-out sequences.
-The GPU benchmark measures accuracy, low-data performance, robustness,
-inference time and estimated energy. The older training roadmap uses a
-different stage numbering scheme.
-
 This research project builds a sparse spiking network from the FlyWire
 *Drosophila melanogaster* connectome. Stage 1 prepares the graph and Stage 2
 checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain
 experiments and learning benchmarks live in `brain/`, `connectome/` and
 `experiments/`. The single-brain training dispatcher is still a scaffold.
+
+## Stage 7 · FlyWire vs conventional AI
+
+Seven models classified the same synthetic binary sequences. Across delayed
+recall, XOR and majority voting, the Transformer averaged 100% accuracy,
+single-brain FlyWire 76.0% and the 100-brain ring 66.1%.
+
+![Mean accuracy across three seeds. Single FlyWire outperformed the rewired control and echo state network but trailed the LSTM, MLP and Transformer.](results/stage7/accuracy.png)
+
+### Accuracy by task and GPU cost
+
+FlyWire's largest advantage over the rewired control was delayed recall
+(94.8% vs 55.7%). On majority voting, the rewired control led (97.9% vs
+88.5%). Both averaged below 50% on XOR.
+
+![Task accuracy, inference time and estimated energy per sequence for seven models on an RTX 5060 Laptop GPU. The MLP was fastest and used the least energy.](results/stage7/stage7.png)
+
+Time and estimated whole-GPU energy use logarithmic scales. The 100-brain
+ring processes one sequence at a time. The other models process a batch in
+parallel.
+
+[Results and accessible data tables](results/stage7/README.md) · [Benchmark protocol](STAGE7.md) · [Full-size figure](results/stage7/stage7.svg)
 
 ## Quick start
 

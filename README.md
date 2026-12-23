@@ -6,6 +6,30 @@ checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain
 experiments and learning benchmarks live in `brain/`, `connectome/` and
 `experiments/`. The single-brain training dispatcher is still a scaffold.
 
+## Stages 15–16 · What does the wiring contribute?
+
+On the real FlyWire v783 graph, the network recalled the first flash in a
+nine-flash sequence **95.0%** of the time, versus **63.8%** after rewiring
+while preserving each neuron's incoming and outgoing edge counts. The
+rewired network read the last flash more accurately. Across four tasks
+the original graph averaged **77.3%** versus **75.5%** for rewiring
+(paired difference +1.8 ± 2.4 percentage points, 95% interval).
+The Transformer reached **99.7%**. These tests show a recall benefit over
+rewiring and no overall advantage over the conventional models.
+
+![Task accuracy on balanced nine-flash sequences with random graph inputs and outputs at the original gain](results/stages15-16/accuracy.png)
+
+**Steering a virtual fly.** With photoreceptor input, a decoder reading
+1,024 randomly selected neurons reached the target in **98.6%** of trials.
+Reading 1,024 descending neurons instead reduced success to **43.9%**.
+None of the 110 motor neurons showed varying final voltages at the original
+gain. A constant turn still succeeds from half the starting positions.
+This is a one-dimensional simulation with engineered cues and commands.
+
+![Lane success across input and output choices at two gains, with 95% intervals over five seeds](results/stages15-16/steering.png)
+
+[Protocol and limitations](results/stages15-16/README.md) · [Per-task scores, robustness and paired differences](results/stages15-16/tables.md)
+
 ## Stages 10–14 · Memory, navigation and cooperation
 
 Refitting the decoder on the same 64 calibration examples recovered most

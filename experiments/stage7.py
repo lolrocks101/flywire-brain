@@ -38,7 +38,7 @@ def dataset(seed):
             torch.tensor(labels[ids], dtype=torch.float32))
 
 
-def load_graph(raw):
+def load_graph(raw, *, include_ids=False):
     paths = [raw / name for name in ("connections_princeton.csv.gz",
                                       "consolidated_cell_types.csv.gz")]
     graph = FullFAFBNTConnectome(*paths)
@@ -50,7 +50,10 @@ def load_graph(raw):
     w.sort_indices()
     if w.shape != (139144, 139144) or not np.isfinite(w.data).all():
         raise ValueError("Expected the full FAFB v783 population")
-    return w, {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
+    hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
+    if include_ids:
+        return w, hashes, graph.neuron_ids
+    return w, hashes
 
 
 class Fly(nn.Module):

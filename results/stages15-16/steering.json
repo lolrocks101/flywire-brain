@@ -1,0 +1,622 @@
+[
+  {
+    "seed": 101,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.65625,
+    "success": 0.650390625,
+    "mean_steps": 8.8125
+  },
+  {
+    "seed": 101,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.484375,
+    "success": 0.25,
+    "mean_steps": 10.86328125
+  },
+  {
+    "seed": 101,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.46875,
+    "success": 0.2109375,
+    "mean_steps": 11.17578125
+  },
+  {
+    "seed": 101,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.90625,
+    "success": 0.998046875,
+    "mean_steps": 5.0546875
+  },
+  {
+    "seed": 101,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.515625,
+    "success": 0.2890625,
+    "mean_steps": 10.63671875
+  },
+  {
+    "seed": 101,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.5,
+    "success": 0.5,
+    "mean_steps": 8.0
+  },
+  {
+    "seed": 101,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.734375,
+    "success": 0.833984375,
+    "mean_steps": 7.4375
+  },
+  {
+    "seed": 101,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.5,
+    "success": 0.25390625,
+    "mean_steps": 10.78125
+  },
+  {
+    "seed": 101,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.4375,
+    "success": 0.15234375,
+    "mean_steps": 11.33984375
+  },
+  {
+    "seed": 101,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.796875,
+    "success": 0.818359375,
+    "mean_steps": 6.66796875
+  },
+  {
+    "seed": 101,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.421875,
+    "success": 0.173828125,
+    "mean_steps": 11.21484375
+  },
+  {
+    "seed": 101,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.46875,
+    "success": 0.20703125,
+    "mean_steps": 11.1171875
+  },
+  {
+    "seed": 101,
+    "source": "Oracle",
+    "dest": "Oracle",
+    "gain": 0,
+    "success": 1.0,
+    "mean_steps": 4.0
+  },
+  {
+    "seed": 101,
+    "source": "Random",
+    "dest": "Random",
+    "gain": 0,
+    "success": 0.291015625,
+    "mean_steps": 10.79296875
+  },
+  {
+    "seed": 113,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.59375,
+    "success": 0.48828125,
+    "mean_steps": 9.67578125
+  },
+  {
+    "seed": 113,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.5625,
+    "success": 0.40234375,
+    "mean_steps": 10.20703125
+  },
+  {
+    "seed": 113,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.53125,
+    "success": 0.33984375,
+    "mean_steps": 10.4609375
+  },
+  {
+    "seed": 113,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.890625,
+    "success": 0.994140625,
+    "mean_steps": 5.0703125
+  },
+  {
+    "seed": 113,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.53125,
+    "success": 0.33203125,
+    "mean_steps": 10.60546875
+  },
+  {
+    "seed": 113,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.5,
+    "success": 0.5,
+    "mean_steps": 8.0
+  },
+  {
+    "seed": 113,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.703125,
+    "success": 0.740234375,
+    "mean_steps": 8.1953125
+  },
+  {
+    "seed": 113,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.515625,
+    "success": 0.431640625,
+    "mean_steps": 9.67578125
+  },
+  {
+    "seed": 113,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.453125,
+    "success": 0.1953125,
+    "mean_steps": 11.125
+  },
+  {
+    "seed": 113,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.671875,
+    "success": 0.69140625,
+    "mean_steps": 8.4765625
+  },
+  {
+    "seed": 113,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.53125,
+    "success": 0.314453125,
+    "mean_steps": 10.60546875
+  },
+  {
+    "seed": 113,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.578125,
+    "success": 0.431640625,
+    "mean_steps": 10.09765625
+  },
+  {
+    "seed": 113,
+    "source": "Oracle",
+    "dest": "Oracle",
+    "gain": 0,
+    "success": 1.0,
+    "mean_steps": 4.0
+  },
+  {
+    "seed": 113,
+    "source": "Random",
+    "dest": "Random",
+    "gain": 0,
+    "success": 0.22265625,
+    "mean_steps": 10.98828125
+  },
+  {
+    "seed": 127,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.609375,
+    "success": 0.552734375,
+    "mean_steps": 9.33203125
+  },
+  {
+    "seed": 127,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.59375,
+    "success": 0.4921875,
+    "mean_steps": 9.5625
+  },
+  {
+    "seed": 127,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.609375,
+    "success": 0.525390625,
+    "mean_steps": 9.375
+  },
+  {
+    "seed": 127,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.828125,
+    "success": 0.966796875,
+    "mean_steps": 5.8828125
+  },
+  {
+    "seed": 127,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.609375,
+    "success": 0.53515625,
+    "mean_steps": 9.375
+  },
+  {
+    "seed": 127,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.5,
+    "success": 0.5,
+    "mean_steps": 8.0
+  },
+  {
+    "seed": 127,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.578125,
+    "success": 0.44140625,
+    "mean_steps": 9.875
+  },
+  {
+    "seed": 127,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.484375,
+    "success": 0.240234375,
+    "mean_steps": 10.86328125
+  },
+  {
+    "seed": 127,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.59375,
+    "success": 0.505859375,
+    "mean_steps": 9.66015625
+  },
+  {
+    "seed": 127,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.78125,
+    "success": 0.90625,
+    "mean_steps": 6.578125
+  },
+  {
+    "seed": 127,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.4375,
+    "success": 0.33984375,
+    "mean_steps": 10.4140625
+  },
+  {
+    "seed": 127,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.421875,
+    "success": 0.25390625,
+    "mean_steps": 10.7890625
+  },
+  {
+    "seed": 127,
+    "source": "Oracle",
+    "dest": "Oracle",
+    "gain": 0,
+    "success": 1.0,
+    "mean_steps": 4.0
+  },
+  {
+    "seed": 127,
+    "source": "Random",
+    "dest": "Random",
+    "gain": 0,
+    "success": 0.28125,
+    "mean_steps": 10.765625
+  },
+  {
+    "seed": 139,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.625,
+    "success": 0.59765625,
+    "mean_steps": 9.08984375
+  },
+  {
+    "seed": 139,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.671875,
+    "success": 0.705078125,
+    "mean_steps": 8.43359375
+  },
+  {
+    "seed": 139,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.59375,
+    "success": 0.4921875,
+    "mean_steps": 9.59765625
+  },
+  {
+    "seed": 139,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.875,
+    "success": 0.978515625,
+    "mean_steps": 5.4375
+  },
+  {
+    "seed": 139,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.640625,
+    "success": 0.609375,
+    "mean_steps": 8.71875
+  },
+  {
+    "seed": 139,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.5,
+    "success": 0.5,
+    "mean_steps": 8.0
+  },
+  {
+    "seed": 139,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.75,
+    "success": 0.8671875,
+    "mean_steps": 7.18359375
+  },
+  {
+    "seed": 139,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.640625,
+    "success": 0.650390625,
+    "mean_steps": 8.8671875
+  },
+  {
+    "seed": 139,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.53125,
+    "success": 0.38671875,
+    "mean_steps": 10.19140625
+  },
+  {
+    "seed": 139,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.828125,
+    "success": 0.943359375,
+    "mean_steps": 5.99609375
+  },
+  {
+    "seed": 139,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.609375,
+    "success": 0.587890625,
+    "mean_steps": 9.2578125
+  },
+  {
+    "seed": 139,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.546875,
+    "success": 0.4375,
+    "mean_steps": 9.83984375
+  },
+  {
+    "seed": 139,
+    "source": "Oracle",
+    "dest": "Oracle",
+    "gain": 0,
+    "success": 1.0,
+    "mean_steps": 4.0
+  },
+  {
+    "seed": 139,
+    "source": "Random",
+    "dest": "Random",
+    "gain": 0,
+    "success": 0.41796875,
+    "mean_steps": 10.06640625
+  },
+  {
+    "seed": 151,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.71875,
+    "success": 0.779296875,
+    "mean_steps": 7.76953125
+  },
+  {
+    "seed": 151,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.53125,
+    "success": 0.34375,
+    "mean_steps": 10.44140625
+  },
+  {
+    "seed": 151,
+    "gain": 1,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.578125,
+    "success": 0.416015625,
+    "mean_steps": 10.0234375
+  },
+  {
+    "seed": 151,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.921875,
+    "success": 0.994140625,
+    "mean_steps": 4.76953125
+  },
+  {
+    "seed": 151,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.515625,
+    "success": 0.427734375,
+    "mean_steps": 9.78515625
+  },
+  {
+    "seed": 151,
+    "gain": 1,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.5,
+    "success": 0.5,
+    "mean_steps": 8.0
+  },
+  {
+    "seed": 151,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Random",
+    "cue_accuracy": 0.671875,
+    "success": 0.650390625,
+    "mean_steps": 8.44921875
+  },
+  {
+    "seed": 151,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Descending",
+    "cue_accuracy": 0.546875,
+    "success": 0.462890625,
+    "mean_steps": 9.66015625
+  },
+  {
+    "seed": 151,
+    "gain": 3,
+    "source": "Random",
+    "dest": "Motor",
+    "cue_accuracy": 0.390625,
+    "success": 0.08984375,
+    "mean_steps": 11.5625
+  },
+  {
+    "seed": 151,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Random",
+    "cue_accuracy": 0.859375,
+    "success": 0.955078125,
+    "mean_steps": 5.62890625
+  },
+  {
+    "seed": 151,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Descending",
+    "cue_accuracy": 0.484375,
+    "success": 0.20703125,
+    "mean_steps": 11.00390625
+  },
+  {
+    "seed": 151,
+    "gain": 3,
+    "source": "Visual",
+    "dest": "Motor",
+    "cue_accuracy": 0.4375,
+    "success": 0.208984375,
+    "mean_steps": 11.11328125
+  },
+  {
+    "seed": 151,
+    "source": "Oracle",
+    "dest": "Oracle",
+    "gain": 0,
+    "success": 1.0,
+    "mean_steps": 4.0
+  },
+  {
+    "seed": 151,
+    "source": "Random",
+    "dest": "Random",
+    "gain": 0,
+    "success": 0.333984375,
+    "mean_steps": 10.51171875
+  }
+]

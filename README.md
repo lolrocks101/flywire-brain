@@ -6,6 +6,37 @@ checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain
 experiments and learning benchmarks live in `brain/`, `connectome/` and
 `experiments/`. The single-brain training dispatcher is still a scaffold.
 
+## Stages 18–20 · Learning to forage
+
+The virtual fly turns, moves and stops to collect food in a 2D arena.
+Its visual input encodes food bearing, contact and an obstacle directly
+ahead. A learned controller uses activity from 110 motor neurons.
+Run `python -m experiments.forage_view` to watch a saved policy on CPU
+or add `--train` to watch learning on CUDA.
+
+![A foraging agent with a teal trail, blue obstacles and orange food, alongside motor spikes and episode returns](results/stages18-20/arena.png)
+
+After 5,120 training episodes, FlyWire collected food in **93.4%** of
+held-out trials without a collision and **93.1%** on denser maps.
+The GRU reached **95.5%** on held-out trials. FlyWire learned earlier,
+but its average success over the learning curve was almost identical to
+degree-preserving rewiring (71.9% versus 71.5%). Five seeds give no clear
+evidence of a learning advantage from the biological wiring.
+
+![Food collection through training and individual seed results for eight policies](results/stages18-20/learning.png)
+
+Silencing 10% of internal cells dropped mean collection to **36.2%**.
+With that damage still present, the controller reached **100%** after
+2,560 additional training episodes. This recovery required retraining.
+
+![Mean and individual recovery curves with a fixed lesion](results/stages18-20/recovery.png)
+
+The real FlyWire graph supplies cached responses to 17 artificial visual
+symbols. A motor trace persists between decisions. Learning changes the
+controller weights while the anatomical graph stays fixed.
+
+[Protocol and reproduction](results/stages18-20/README.md) · [Scores and paired intervals](results/stages18-20/tables.md)
+
 ## Stage 17 · From photoreceptors to motor spikes
 
 The original motor readout scored **50%** on left/right cues. Across five

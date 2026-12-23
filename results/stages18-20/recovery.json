@@ -1,0 +1,202 @@
+[
+  {
+    "seed": 101,
+    "episodes": 0,
+    "success": 0.0,
+    "safe": 1.0,
+    "safe_success": 0.0,
+    "hits": 0.0,
+    "steps": 23.986328125,
+    "reward": 0.35677993297576904
+  },
+  {
+    "seed": 101,
+    "episodes": 640,
+    "success": 0.74609375,
+    "safe": 1.0,
+    "safe_success": 0.74609375,
+    "hits": 0.0,
+    "steps": 14.048828125,
+    "reward": 9.290240287780762
+  },
+  {
+    "seed": 101,
+    "episodes": 1280,
+    "success": 0.994140625,
+    "safe": 0.8046875,
+    "safe_success": 0.8046875,
+    "hits": 0.443359375,
+    "steps": 10.517578125,
+    "reward": 10.226197242736816
+  },
+  {
+    "seed": 101,
+    "episodes": 2560,
+    "success": 1.0,
+    "safe": 1.0,
+    "safe_success": 1.0,
+    "hits": 0.0,
+    "steps": 9.5,
+    "reward": 10.739751815795898
+  },
+  {
+    "seed": 113,
+    "episodes": 0,
+    "success": 0.86328125,
+    "safe": 1.0,
+    "safe_success": 0.86328125,
+    "hits": 0.0,
+    "steps": 11.6796875,
+    "reward": 8.930069923400879
+  },
+  {
+    "seed": 113,
+    "episodes": 640,
+    "success": 1.0,
+    "safe": 0.8046875,
+    "safe_success": 0.8046875,
+    "hits": 0.216796875,
+    "steps": 9.7109375,
+    "reward": 10.386534690856934
+  },
+  {
+    "seed": 113,
+    "episodes": 1280,
+    "success": 1.0,
+    "safe": 1.0,
+    "safe_success": 1.0,
+    "hits": 0.0,
+    "steps": 9.541015625,
+    "reward": 10.628273010253906
+  },
+  {
+    "seed": 113,
+    "episodes": 2560,
+    "success": 1.0,
+    "safe": 1.0,
+    "safe_success": 1.0,
+    "hits": 0.0,
+    "steps": 9.453125,
+    "reward": 10.621261596679688
+  },
+  {
+    "seed": 127,
+    "episodes": 0,
+    "success": 0.17578125,
+    "safe": 0.61328125,
+    "safe_success": 0.17578125,
+    "hits": 2.001953125,
+    "steps": 21.46484375,
+    "reward": -0.8318437337875366
+  },
+  {
+    "seed": 127,
+    "episodes": 640,
+    "success": 0.255859375,
+    "safe": 0.67578125,
+    "safe_success": 0.255859375,
+    "hits": 4.9609375,
+    "steps": 19.3671875,
+    "reward": -1.4186334609985352
+  },
+  {
+    "seed": 127,
+    "episodes": 1280,
+    "success": 0.68359375,
+    "safe": 0.9765625,
+    "safe_success": 0.662109375,
+    "hits": 0.0234375,
+    "steps": 14.380859375,
+    "reward": 8.298713684082031
+  },
+  {
+    "seed": 127,
+    "episodes": 2560,
+    "success": 1.0,
+    "safe": 1.0,
+    "safe_success": 1.0,
+    "hits": 0.0,
+    "steps": 9.64453125,
+    "reward": 10.85937213897705
+  },
+  {
+    "seed": 139,
+    "episodes": 0,
+    "success": 0.0,
+    "safe": 1.0,
+    "safe_success": 0.0,
+    "hits": 0.0,
+    "steps": 24.0,
+    "reward": -1.4419724941253662
+  },
+  {
+    "seed": 139,
+    "episodes": 640,
+    "success": 0.802734375,
+    "safe": 0.802734375,
+    "safe_success": 0.802734375,
+    "hits": 3.5703125,
+    "steps": 11.234375,
+    "reward": 4.900982856750488
+  },
+  {
+    "seed": 139,
+    "episodes": 1280,
+    "success": 0.64453125,
+    "safe": 0.984375,
+    "safe_success": 0.634765625,
+    "hits": 0.015625,
+    "steps": 15.689453125,
+    "reward": 8.757500648498535
+  },
+  {
+    "seed": 139,
+    "episodes": 2560,
+    "success": 1.0,
+    "safe": 1.0,
+    "safe_success": 1.0,
+    "hits": 0.0,
+    "steps": 9.388671875,
+    "reward": 10.8114652633667
+  },
+  {
+    "seed": 151,
+    "episodes": 0,
+    "success": 0.771484375,
+    "safe": 1.0,
+    "safe_success": 0.771484375,
+    "hits": 0.0,
+    "steps": 12.6171875,
+    "reward": 8.171123504638672
+  },
+  {
+    "seed": 151,
+    "episodes": 640,
+    "success": 0.984375,
+    "safe": 0.91796875,
+    "safe_success": 0.90234375,
+    "hits": 0.083984375,
+    "steps": 9.92578125,
+    "reward": 10.615283966064453
+  },
+  {
+    "seed": 151,
+    "episodes": 1280,
+    "success": 1.0,
+    "safe": 1.0,
+    "safe_success": 1.0,
+    "hits": 0.0,
+    "steps": 10.576171875,
+    "reward": 10.933706283569336
+  },
+  {
+    "seed": 151,
+    "episodes": 2560,
+    "success": 1.0,
+    "safe": 1.0,
+    "safe_success": 1.0,
+    "hits": 0.0,
+    "steps": 10.52734375,
+    "reward": 10.935755729675293
+  }
+]

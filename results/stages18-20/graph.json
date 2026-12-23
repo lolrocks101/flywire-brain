@@ -1,0 +1,134 @@
+{
+  "hashes": {
+    "connections_princeton.csv.gz": "445f996bf6c4b1803b9ba186189138a3061ff8623aa94c0abcf38af30a5bd48b",
+    "consolidated_cell_types.csv.gz": "8aba246d71dc40361677493629972ce3883048c3d02010adc42bda22962a1a2d",
+    "classification.csv.gz": "e946b552f4056dfc977707be0674609832c3f64332a22d69dc0d9615e7aae663"
+  },
+  "neurons": 139144,
+  "edges": 3656481,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "conditions": [
+    {
+      "key": "FlyWire_101",
+      "edges": 791807,
+      "unique": 17,
+      "mean_spikes": 258.8823547363281
+    },
+    {
+      "key": "FlyWire_101_damage",
+      "edges": 791807,
+      "unique": 17,
+      "mean_spikes": 171.1764678955078
+    },
+    {
+      "key": "Rewired_101",
+      "edges": 813653,
+      "unique": 17,
+      "mean_spikes": 228.7058868408203
+    },
+    {
+      "key": "Rewired_101_damage",
+      "edges": 813653,
+      "unique": 17,
+      "mean_spikes": 208.5294189453125
+    },
+    {
+      "key": "FlyWire_113",
+      "edges": 791518,
+      "unique": 17,
+      "mean_spikes": 226.23529052734375
+    },
+    {
+      "key": "FlyWire_113_damage",
+      "edges": 791518,
+      "unique": 17,
+      "mean_spikes": 179.5294189453125
+    },
+    {
+      "key": "Rewired_113",
+      "edges": 821597,
+      "unique": 17,
+      "mean_spikes": 242.05882263183594
+    },
+    {
+      "key": "Rewired_113_damage",
+      "edges": 821597,
+      "unique": 17,
+      "mean_spikes": 218.0
+    },
+    {
+      "key": "FlyWire_127",
+      "edges": 801217,
+      "unique": 17,
+      "mean_spikes": 244.8235321044922
+    },
+    {
+      "key": "FlyWire_127_damage",
+      "edges": 801217,
+      "unique": 17,
+      "mean_spikes": 167.94117736816406
+    },
+    {
+      "key": "Rewired_127",
+      "edges": 823128,
+      "unique": 17,
+      "mean_spikes": 212.05882263183594
+    },
+    {
+      "key": "Rewired_127_damage",
+      "edges": 823128,
+      "unique": 17,
+      "mean_spikes": 199.2941131591797
+    },
+    {
+      "key": "FlyWire_139",
+      "edges": 796912,
+      "unique": 17,
+      "mean_spikes": 251.35293579101562
+    },
+    {
+      "key": "FlyWire_139_damage",
+      "edges": 796912,
+      "unique": 17,
+      "mean_spikes": 210.7058868408203
+    },
+    {
+      "key": "Rewired_139",
+      "edges": 819202,
+      "unique": 17,
+      "mean_spikes": 231.1764678955078
+    },
+    {
+      "key": "Rewired_139_damage",
+      "edges": 819202,
+      "unique": 17,
+      "mean_spikes": 192.4705810546875
+    },
+    {
+      "key": "FlyWire_151",
+      "edges": 786531,
+      "unique": 17,
+      "mean_spikes": 254.76470947265625
+    },
+    {
+      "key": "FlyWire_151_damage",
+      "edges": 786531,
+      "unique": 17,
+      "mean_spikes": 206.1764678955078
+    },
+    {
+      "key": "Rewired_151",
+      "edges": 824198,
+      "unique": 17,
+      "mean_spikes": 229.23529052734375
+    },
+    {
+      "key": "Rewired_151_damage",
+      "edges": 824198,
+      "unique": 17,
+      "mean_spikes": 206.35293579101562
+    }
+  ]
+}

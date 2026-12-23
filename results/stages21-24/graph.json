@@ -1,0 +1,217 @@
+{
+  "hashes": {
+    "connections_princeton.csv.gz": "445f996bf6c4b1803b9ba186189138a3061ff8623aa94c0abcf38af30a5bd48b",
+    "consolidated_cell_types.csv.gz": "8aba246d71dc40361677493629972ce3883048c3d02010adc42bda22962a1a2d",
+    "classification.csv.gz": "e946b552f4056dfc977707be0674609832c3f64332a22d69dc0d9615e7aae663"
+  },
+  "neurons": 139144,
+  "edges": 3656481,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "graphs": {
+    "FlyWire_101": [
+      {
+        "n": 1388,
+        "edges": 4140
+      },
+      {
+        "n": 1223,
+        "edges": 3981
+      },
+      {
+        "n": 523,
+        "edges": 3586
+      },
+      {
+        "n": 97,
+        "edges": 2315
+      },
+      {
+        "n": 2,
+        "edges": 70
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      }
+    ],
+    "Rewired_101": [
+      {
+        "n": 1217,
+        "edges": 1927
+      },
+      {
+        "n": 102,
+        "edges": 1506
+      },
+      {
+        "n": 2,
+        "edges": 28
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      }
+    ],
+    "FlyWire_113": [
+      {
+        "n": 1206,
+        "edges": 3481
+      },
+      {
+        "n": 1130,
+        "edges": 3273
+      },
+      {
+        "n": 468,
+        "edges": 3193
+      },
+      {
+        "n": 56,
+        "edges": 1444
+      },
+      {
+        "n": 1,
+        "edges": 22
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      }
+    ],
+    "Rewired_113": [
+      {
+        "n": 1277,
+        "edges": 2009
+      },
+      {
+        "n": 134,
+        "edges": 1572
+      },
+      {
+        "n": 4,
+        "edges": 63
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      }
+    ],
+    "FlyWire_127": [
+      {
+        "n": 1236,
+        "edges": 3833
+      },
+      {
+        "n": 1105,
+        "edges": 3221
+      },
+      {
+        "n": 457,
+        "edges": 3031
+      },
+      {
+        "n": 57,
+        "edges": 1426
+      },
+      {
+        "n": 4,
+        "edges": 45
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      }
+    ],
+    "Rewired_127": [
+      {
+        "n": 1247,
+        "edges": 1992
+      },
+      {
+        "n": 85,
+        "edges": 1543
+      },
+      {
+        "n": 1,
+        "edges": 5
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      },
+      {
+        "n": 0,
+        "edges": 0
+      }
+    ]
+  }
+}

@@ -6,6 +6,32 @@ checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain
 experiments and learning benchmarks live in `brain/`, `connectome/` and
 `experiments/`. The single-brain training dispatcher is still a scaffold.
 
+## Stages 21–24 · Continuous foraging and cooperation
+
+The fly now uses short-range vision and local odor gradients to find two
+food sources while avoiding a predator and a moving obstacle. The simulator
+keeps membrane state between decisions and adjusts synapses leading to
+motor neurons. It runs a calibrated subset of the FlyWire graph with
+2,861–3,233 downstream cells plus 2,304 receptors. A single fly averaged
+**616 decisions per second** on an RTX 5060 Laptop GPU.
+
+Across three seeds, FlyWire collected at least one item in **79.2%** of
+dense-map trials after training. PPO reached **92.5%** and the rewired
+control reached **85.6%**. With odor disabled at evaluation, FlyWire fell
+to **0.3%**. In paired trials, learned messages gave no clear advantage
+over muting or shuffling the messages.
+
+![Dense-map collection rates, sensory controls and the percentage of pairs collecting both items](results/stages21-24/summary.png)
+
+On sparse maps, silencing about 10% of internal cells reduced collection
+from **78.5%** to **49.5%**. With the same cells silenced, 3,072 additional
+training episodes brought it back to **76.9%**. The thin lines show how
+much the damage affected each seed.
+
+![Recovery after damage across three seeds and two retraining checkpoints](results/stages21-24/recovery.png)
+
+[Protocol and reproduction](results/stages21-24/README.md) · [Benchmark tables](results/stages21-24/tables.md)
+
 ## Stages 18–20 · Learning to forage
 
 The virtual fly turns, moves and stops to collect food in a 2D arena.

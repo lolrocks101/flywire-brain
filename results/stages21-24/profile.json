@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 101,
+    "ms": 1.3749281393268464,
+    "decisions_per_second": 727.3107382103561,
+    "millijoules": 25.63030781274675,
+    "mean_watts": 18.641198095847496,
+    "power_samples": 55,
+    "batches": 2182,
+    "peak_mib": 9.40869140625
+  },
+  {
+    "seed": 113,
+    "ms": 1.863570745346738,
+    "decisions_per_second": 536.604259589801,
+    "millijoules": 44.7888211921493,
+    "mean_watts": 24.033872233713264,
+    "power_samples": 56,
+    "batches": 1610,
+    "peak_mib": 9.3740234375
+  },
+  {
+    "seed": 127,
+    "ms": 1.7145173714296627,
+    "decisions_per_second": 583.2545162060054,
+    "millijoules": 53.307254596517204,
+    "mean_watts": 31.091696989962003,
+    "power_samples": 55,
+    "batches": 1750,
+    "peak_mib": 9.3701171875
+  }
+]

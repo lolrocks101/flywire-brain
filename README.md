@@ -6,6 +6,29 @@ checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain
 experiments and learning benchmarks live in `brain/`, `connectome/` and
 `experiments/`. The single-brain training dispatcher is still a scaffold.
 
+## Stage 17 · From photoreceptors to motor spikes
+
+The original motor readout scored **50%** on left/right cues. Across five
+seeds, the Stage 17 decoder correctly classified **320 of 320** clean
+held-out trials and reached the target in every simulated lane replay.
+It samples spikes at each neuron's estimated delay, rescales incoming
+currents and uses a feedforward subset of existing FlyWire connections.
+On average, 99.2 of the 110 motor cells varied across clean test trials.
+
+![Motor cue accuracy and lane success for the original graph, timing, routing, scaling, combined method and stress tests](results/stage17/motor.png)
+
+With 20% photoreceptor dropout, cue accuracy fell to **92.8%**. Silencing
+10% of internal cells reduced it to **90.0%**, including one seed at chance.
+Refitting the decoder on the same training examples restored **100%** with
+the damage still present. Cutting either visual input or the first relay
+returned performance to chance.
+
+These are artificial flashes on real anatomy. The benchmark uses a learned
+turn command and a one-dimensional simulator. It does not establish how
+a living fly steers.
+
+[Method and reproduction](results/stage17/README.md) · [Motor and descending results by seed](results/stage17/tables.md)
+
 ## Stages 15–16 · What does the wiring contribute?
 
 On the real FlyWire v783 graph, the network recalled the first flash in a

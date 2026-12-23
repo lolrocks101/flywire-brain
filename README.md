@@ -6,6 +6,17 @@ checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain
 experiments and learning benchmarks live in `brain/`, `connectome/` and
 `experiments/`. The single-brain training dispatcher is still a scaffold.
 
+## Stages 10–14 · Memory, navigation and cooperation
+
+Refitting the decoder on the same 64 calibration examples recovered most
+of the short-delay recall lost after plasticity. At 33 bits the stabilized
+single-brain readout retained 71.6% recall after XOR training. In a simple
+2D arena, a raw-direction controller matched the best FlyWire controllers.
+
+![Nine-bit recall recovered after refitting. The single, team and raw-sign controllers each reached every test target.](results/stages10-14/results.png)
+
+[Research report and reproduction](results/stages10-14/README.md) · [All benchmark tables](results/stages10-14/tables.md)
+
 ## Stage 9 · Persistent learning and routing
 
 Four FlyWire brains now retain synaptic changes across trials. We tested

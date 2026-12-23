@@ -1,0 +1,278 @@
+{
+  "hashes": {
+    "connections_princeton.csv.gz": "445f996bf6c4b1803b9ba186189138a3061ff8623aa94c0abcf38af30a5bd48b",
+    "consolidated_cell_types.csv.gz": "8aba246d71dc40361677493629972ce3883048c3d02010adc42bda22962a1a2d"
+  },
+  "runs": [
+    {
+      "seed": 17,
+      "length": 9,
+      "width": 128,
+      "stable": false,
+      "initial": 0.9921875,
+      "retained": 1.0,
+      "xor": 0.484375,
+      "rate": 0.50177001953125
+    },
+    {
+      "seed": 17,
+      "length": 9,
+      "width": 512,
+      "stable": false,
+      "initial": 1.0,
+      "retained": 1.0,
+      "xor": 0.453125,
+      "rate": 0.50238037109375
+    },
+    {
+      "seed": 17,
+      "length": 9,
+      "width": 512,
+      "stable": true,
+      "initial": 1.0,
+      "retained": 1.0,
+      "xor": 0.609375,
+      "rate": 0.43780517578125
+    },
+    {
+      "seed": 17,
+      "length": 17,
+      "width": 128,
+      "stable": false,
+      "initial": 0.953125,
+      "retained": 0.9453125,
+      "xor": 0.578125,
+      "rate": 0.50067138671875
+    },
+    {
+      "seed": 17,
+      "length": 17,
+      "width": 512,
+      "stable": false,
+      "initial": 0.953125,
+      "retained": 0.953125,
+      "xor": 0.5703125,
+      "rate": 0.5113525390625
+    },
+    {
+      "seed": 17,
+      "length": 17,
+      "width": 512,
+      "stable": true,
+      "initial": 0.953125,
+      "retained": 0.9609375,
+      "xor": 0.640625,
+      "rate": 0.38665771484375
+    },
+    {
+      "seed": 17,
+      "length": 33,
+      "width": 128,
+      "stable": false,
+      "initial": 0.734375,
+      "retained": 0.734375,
+      "xor": 0.5546875,
+      "rate": 0.50341796875
+    },
+    {
+      "seed": 17,
+      "length": 33,
+      "width": 512,
+      "stable": false,
+      "initial": 0.75,
+      "retained": 0.703125,
+      "xor": 0.53125,
+      "rate": 0.49871826171875
+    },
+    {
+      "seed": 17,
+      "length": 33,
+      "width": 512,
+      "stable": true,
+      "initial": 0.7578125,
+      "retained": 0.71875,
+      "xor": 0.6171875,
+      "rate": 0.3570556640625
+    },
+    {
+      "seed": 29,
+      "length": 9,
+      "width": 128,
+      "stable": false,
+      "initial": 1.0,
+      "retained": 0.984375,
+      "xor": 0.46875,
+      "rate": 0.4879150390625
+    },
+    {
+      "seed": 29,
+      "length": 9,
+      "width": 512,
+      "stable": false,
+      "initial": 1.0,
+      "retained": 1.0,
+      "xor": 0.421875,
+      "rate": 0.49920654296875
+    },
+    {
+      "seed": 29,
+      "length": 9,
+      "width": 512,
+      "stable": true,
+      "initial": 1.0,
+      "retained": 1.0,
+      "xor": 0.6484375,
+      "rate": 0.43072509765625
+    },
+    {
+      "seed": 29,
+      "length": 17,
+      "width": 128,
+      "stable": false,
+      "initial": 0.859375,
+      "retained": 0.859375,
+      "xor": 0.4921875,
+      "rate": 0.50030517578125
+    },
+    {
+      "seed": 29,
+      "length": 17,
+      "width": 512,
+      "stable": false,
+      "initial": 0.9296875,
+      "retained": 0.9140625,
+      "xor": 0.5234375,
+      "rate": 0.50250244140625
+    },
+    {
+      "seed": 29,
+      "length": 17,
+      "width": 512,
+      "stable": true,
+      "initial": 0.9453125,
+      "retained": 0.9609375,
+      "xor": 0.5859375,
+      "rate": 0.38433837890625
+    },
+    {
+      "seed": 29,
+      "length": 33,
+      "width": 128,
+      "stable": false,
+      "initial": 0.5234375,
+      "retained": 0.5390625,
+      "xor": 0.5234375,
+      "rate": 0.4805908203125
+    },
+    {
+      "seed": 29,
+      "length": 33,
+      "width": 512,
+      "stable": false,
+      "initial": 0.703125,
+      "retained": 0.6796875,
+      "xor": 0.5546875,
+      "rate": 0.5074462890625
+    },
+    {
+      "seed": 29,
+      "length": 33,
+      "width": 512,
+      "stable": true,
+      "initial": 0.6640625,
+      "retained": 0.703125,
+      "xor": 0.609375,
+      "rate": 0.3399658203125
+    },
+    {
+      "seed": 43,
+      "length": 9,
+      "width": 128,
+      "stable": false,
+      "initial": 0.9609375,
+      "retained": 0.9296875,
+      "xor": 0.4375,
+      "rate": 0.49700927734375
+    },
+    {
+      "seed": 43,
+      "length": 9,
+      "width": 512,
+      "stable": false,
+      "initial": 0.96875,
+      "retained": 0.9453125,
+      "xor": 0.4375,
+      "rate": 0.490966796875
+    },
+    {
+      "seed": 43,
+      "length": 9,
+      "width": 512,
+      "stable": true,
+      "initial": 0.96875,
+      "retained": 0.9765625,
+      "xor": 0.546875,
+      "rate": 0.426513671875
+    },
+    {
+      "seed": 43,
+      "length": 17,
+      "width": 128,
+      "stable": false,
+      "initial": 0.8046875,
+      "retained": 0.828125,
+      "xor": 0.5078125,
+      "rate": 0.5032958984375
+    },
+    {
+      "seed": 43,
+      "length": 17,
+      "width": 512,
+      "stable": false,
+      "initial": 0.8671875,
+      "retained": 0.8671875,
+      "xor": 0.546875,
+      "rate": 0.4945068359375
+    },
+    {
+      "seed": 43,
+      "length": 17,
+      "width": 512,
+      "stable": true,
+      "initial": 0.8671875,
+      "retained": 0.8671875,
+      "xor": 0.578125,
+      "rate": 0.38055419921875
+    },
+    {
+      "seed": 43,
+      "length": 33,
+      "width": 128,
+      "stable": false,
+      "initial": 0.734375,
+      "retained": 0.7421875,
+      "xor": 0.53125,
+      "rate": 0.4949951171875
+    },
+    {
+      "seed": 43,
+      "length": 33,
+      "width": 512,
+      "stable": false,
+      "initial": 0.7421875,
+      "retained": 0.6953125,
+      "xor": 0.4765625,
+      "rate": 0.49658203125
+    },
+    {
+      "seed": 43,
+      "length": 33,
+      "width": 512,
+      "stable": true,
+      "initial": 0.75,
+      "retained": 0.7265625,
+      "xor": 0.53125,
+      "rate": 0.36077880859375
+    }
+  ]
+}

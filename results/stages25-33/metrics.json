@@ -1,0 +1,555 @@
+{
+  "neurons": 139144,
+  "edges": 3656481,
+  "hashes": {
+    "connections_princeton.csv.gz": "445f996bf6c4b1803b9ba186189138a3061ff8623aa94c0abcf38af30a5bd48b",
+    "consolidated_cell_types.csv.gz": "8aba246d71dc40361677493629972ce3883048c3d02010adc42bda22962a1a2d",
+    "classification.csv.gz": "e946b552f4056dfc977707be0674609832c3f64332a22d69dc0d9615e7aae663"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "batch": 32,
+  "steps": 48,
+  "runs": [
+    {
+      "seed": 101,
+      "model": "FlyWire",
+      "before": {
+        "collection": 0.046875,
+        "meals": 0.046875,
+        "hits": 11.9609375,
+        "return": -6.812432289123535,
+        "survival": 0.0,
+        "voxels": 3.4609375
+      },
+      "trained": {
+        "collection": 0.828125,
+        "meals": 2.2421875,
+        "hits": 0.171875,
+        "return": 8.290521621704102,
+        "survival": 0.9296875,
+        "voxels": 4.734375
+      },
+      "no_map": {
+        "collection": 0.53125,
+        "meals": 1.078125,
+        "hits": 0.3671875,
+        "return": 2.886784553527832,
+        "survival": 0.7265625,
+        "voxels": 4.7265625
+      },
+      "blind": {
+        "collection": 0.6328125,
+        "meals": 1.8515625,
+        "hits": 0.0390625,
+        "return": 6.733258247375488,
+        "survival": 0.8828125,
+        "voxels": 3.2421875
+      },
+      "profile": {
+        "decisions_s": 6844.418907037,
+        "seconds": 5.161577699996997,
+        "watts": 77.36051282051281,
+        "samples": 39,
+        "mj_per_decision": 11.302714499396817
+      },
+      "disabled": 13658,
+      "damaged": {
+        "collection": 0.828125,
+        "meals": 2.1953125,
+        "hits": 0.1640625,
+        "return": 8.010271072387695,
+        "survival": 0.9375,
+        "voxels": 4.609375
+      },
+      "retrained": {
+        "collection": 0.9140625,
+        "meals": 1.9765625,
+        "hits": 1.03125,
+        "return": 10.187033653259277,
+        "survival": 0.875,
+        "voxels": 9.4296875
+      }
+    },
+    {
+      "seed": 101,
+      "model": "Echo",
+      "before": {
+        "collection": 0.046875,
+        "meals": 0.046875,
+        "hits": 11.9609375,
+        "return": -6.812432289123535,
+        "survival": 0.0,
+        "voxels": 3.4609375
+      },
+      "trained": {
+        "collection": 0.8203125,
+        "meals": 2.3515625,
+        "hits": 0.1953125,
+        "return": 10.503528594970703,
+        "survival": 0.921875,
+        "voxels": 5.203125
+      },
+      "no_map": {
+        "collection": 0.921875,
+        "meals": 2.1953125,
+        "hits": 0.4453125,
+        "return": 9.608566284179688,
+        "survival": 0.9375,
+        "voxels": 6.9375
+      },
+      "blind": {
+        "collection": 0.4765625,
+        "meals": 1.2421875,
+        "hits": 0.171875,
+        "return": 4.34841251373291,
+        "survival": 0.8515625,
+        "voxels": 2.6953125
+      },
+      "profile": {
+        "decisions_s": 11987.784868677987,
+        "seconds": 5.125217099994188,
+        "watts": 27.05405405405404,
+        "samples": 37,
+        "mj_per_decision": 2.25680176533211
+      },
+      "disabled": 51,
+      "damaged": {
+        "collection": 0.921875,
+        "meals": 2.5703125,
+        "hits": 0.265625,
+        "return": 12.570269584655762,
+        "survival": 0.9609375,
+        "voxels": 6.3671875
+      },
+      "retrained": {
+        "collection": 0.96875,
+        "meals": 2.7578125,
+        "hits": 0.3046875,
+        "return": 14.111509323120117,
+        "survival": 0.984375,
+        "voxels": 7.28125
+      }
+    },
+    {
+      "seed": 101,
+      "model": "Rewired",
+      "before": {
+        "collection": 0.046875,
+        "meals": 0.046875,
+        "hits": 11.9609375,
+        "return": -6.812432289123535,
+        "survival": 0.0,
+        "voxels": 3.4609375
+      },
+      "trained": {
+        "collection": 0.7890625,
+        "meals": 2.234375,
+        "hits": 0.1015625,
+        "return": 9.63808822631836,
+        "survival": 0.9140625,
+        "voxels": 4.3515625
+      },
+      "no_map": {
+        "collection": 0.3359375,
+        "meals": 0.4609375,
+        "hits": 0.0546875,
+        "return": 2.484239339828491,
+        "survival": 0.8515625,
+        "voxels": 3.09375
+      },
+      "blind": {
+        "collection": 0.65625,
+        "meals": 2.09375,
+        "hits": 0.03125,
+        "return": 7.440633773803711,
+        "survival": 0.890625,
+        "voxels": 3.2890625
+      },
+      "profile": {
+        "decisions_s": 6925.535070028003,
+        "seconds": 5.101122099993518,
+        "watts": 78.904358974359,
+        "samples": 39,
+        "mj_per_decision": 11.39325094400828
+      },
+      "disabled": 13658,
+      "damaged": {
+        "collection": 0.703125,
+        "meals": 2.0703125,
+        "hits": 0.078125,
+        "return": 8.071213722229004,
+        "survival": 0.90625,
+        "voxels": 3.7421875
+      },
+      "retrained": {
+        "collection": 0.7578125,
+        "meals": 1.890625,
+        "hits": 0.296875,
+        "return": 7.802734375,
+        "survival": 0.8671875,
+        "voxels": 6.4140625
+      }
+    },
+    {
+      "seed": 113,
+      "model": "FlyWire",
+      "before": {
+        "collection": 0.046875,
+        "meals": 0.046875,
+        "hits": 11.9609375,
+        "return": -6.812432289123535,
+        "survival": 0.0,
+        "voxels": 3.4609375
+      },
+      "trained": {
+        "collection": 0.8359375,
+        "meals": 2.265625,
+        "hits": 0.3125,
+        "return": 8.036162376403809,
+        "survival": 0.9140625,
+        "voxels": 4.703125
+      },
+      "no_map": {
+        "collection": 0.5625,
+        "meals": 1.1171875,
+        "hits": 0.28125,
+        "return": 3.403113603591919,
+        "survival": 0.7421875,
+        "voxels": 4.84375
+      },
+      "blind": {
+        "collection": 0.625,
+        "meals": 1.890625,
+        "hits": 0.0,
+        "return": 6.667641639709473,
+        "survival": 0.890625,
+        "voxels": 3.2265625
+      },
+      "profile": {
+        "decisions_s": 6833.630763663799,
+        "seconds": 5.169726199994329,
+        "watts": 79.52358974358971,
+        "samples": 39,
+        "mj_per_decision": 11.637091978460033
+      },
+      "disabled": 13658,
+      "damaged": {
+        "collection": 0.859375,
+        "meals": 2.2890625,
+        "hits": 0.3671875,
+        "return": 8.577998161315918,
+        "survival": 0.9296875,
+        "voxels": 5.2265625
+      },
+      "retrained": {
+        "collection": 0.8515625,
+        "meals": 2.25,
+        "hits": 0.8125,
+        "return": 9.148067474365234,
+        "survival": 0.90625,
+        "voxels": 5.5546875
+      }
+    },
+    {
+      "seed": 113,
+      "model": "Echo",
+      "before": {
+        "collection": 0.046875,
+        "meals": 0.046875,
+        "hits": 11.9609375,
+        "return": -6.812432289123535,
+        "survival": 0.0,
+        "voxels": 3.4609375
+      },
+      "trained": {
+        "collection": 0.9375,
+        "meals": 2.1171875,
+        "hits": 0.015625,
+        "return": 11.139528274536133,
+        "survival": 0.9453125,
+        "voxels": 7.9921875
+      },
+      "no_map": {
+        "collection": 0.5390625,
+        "meals": 0.8125,
+        "hits": 0.359375,
+        "return": 3.67641544342041,
+        "survival": 0.5390625,
+        "voxels": 9.75
+      },
+      "blind": {
+        "collection": 0.4765625,
+        "meals": 1.015625,
+        "hits": 0.109375,
+        "return": 3.8341195583343506,
+        "survival": 0.859375,
+        "voxels": 3.609375
+      },
+      "profile": {
+        "decisions_s": 11902.878046934165,
+        "seconds": 5.032732399995439,
+        "watts": 27.700263157894735,
+        "samples": 38,
+        "mj_per_decision": 2.3271903693098426
+      },
+      "disabled": 51,
+      "damaged": {
+        "collection": 0.90625,
+        "meals": 2.0390625,
+        "hits": 0.4453125,
+        "return": 11.455778121948242,
+        "survival": 0.8984375,
+        "voxels": 8.859375
+      },
+      "retrained": {
+        "collection": 0.90625,
+        "meals": 2.21875,
+        "hits": 0.6015625,
+        "return": 10.996474266052246,
+        "survival": 0.9140625,
+        "voxels": 7.5390625
+      }
+    },
+    {
+      "seed": 113,
+      "model": "Rewired",
+      "before": {
+        "collection": 0.046875,
+        "meals": 0.046875,
+        "hits": 11.9609375,
+        "return": -6.812432289123535,
+        "survival": 0.0,
+        "voxels": 3.4609375
+      },
+      "trained": {
+        "collection": 0.640625,
+        "meals": 1.9453125,
+        "hits": 0.0546875,
+        "return": 7.893423557281494,
+        "survival": 0.890625,
+        "voxels": 3.53125
+      },
+      "no_map": {
+        "collection": 0.5,
+        "meals": 0.7421875,
+        "hits": 0.0234375,
+        "return": 3.963496208190918,
+        "survival": 0.859375,
+        "voxels": 3.7890625
+      },
+      "blind": {
+        "collection": 0.609375,
+        "meals": 1.859375,
+        "hits": 0.0,
+        "return": 6.7187910079956055,
+        "survival": 0.875,
+        "voxels": 3.2109375
+      },
+      "profile": {
+        "decisions_s": 6827.865336362609,
+        "seconds": 5.174091499997303,
+        "watts": 79.36512820512822,
+        "samples": 39,
+        "mj_per_decision": 11.623710236706016
+      },
+      "disabled": 13658,
+      "damaged": {
+        "collection": 0.7265625,
+        "meals": 1.9921875,
+        "hits": 0.2734375,
+        "return": 8.897387504577637,
+        "survival": 0.8984375,
+        "voxels": 4.2421875
+      },
+      "retrained": {
+        "collection": 0.921875,
+        "meals": 2.3515625,
+        "hits": 0.6640625,
+        "return": 12.290491104125977,
+        "survival": 0.9140625,
+        "voxels": 8.453125
+      }
+    },
+    {
+      "seed": 127,
+      "model": "FlyWire",
+      "before": {
+        "collection": 0.046875,
+        "meals": 0.046875,
+        "hits": 11.9609375,
+        "return": -6.812432289123535,
+        "survival": 0.0,
+        "voxels": 3.4609375
+      },
+      "trained": {
+        "collection": 0.8828125,
+        "meals": 2.40625,
+        "hits": 0.28125,
+        "return": 9.345510482788086,
+        "survival": 0.9453125,
+        "voxels": 5.0859375
+      },
+      "no_map": {
+        "collection": 0.2109375,
+        "meals": 0.3671875,
+        "hits": 0.234375,
+        "return": 0.9193457961082458,
+        "survival": 0.59375,
+        "voxels": 4.640625
+      },
+      "blind": {
+        "collection": 0.625,
+        "meals": 1.8828125,
+        "hits": 0.1015625,
+        "return": 6.880345344543457,
+        "survival": 0.8828125,
+        "voxels": 3.4140625
+      },
+      "profile": {
+        "decisions_s": 6287.351616877008,
+        "seconds": 5.130299999989802,
+        "watts": 79.01461538461534,
+        "samples": 39,
+        "mj_per_decision": 12.567233423452578
+      },
+      "disabled": 13658,
+      "damaged": {
+        "collection": 0.859375,
+        "meals": 2.3515625,
+        "hits": 0.40625,
+        "return": 9.219762802124023,
+        "survival": 0.9140625,
+        "voxels": 5.234375
+      },
+      "retrained": {
+        "collection": 0.8515625,
+        "meals": 2.2890625,
+        "hits": 0.3515625,
+        "return": 9.39102554321289,
+        "survival": 0.9296875,
+        "voxels": 5.1796875
+      }
+    },
+    {
+      "seed": 127,
+      "model": "Echo",
+      "before": {
+        "collection": 0.046875,
+        "meals": 0.046875,
+        "hits": 11.9609375,
+        "return": -6.812432289123535,
+        "survival": 0.0,
+        "voxels": 3.4609375
+      },
+      "trained": {
+        "collection": 0.953125,
+        "meals": 1.8515625,
+        "hits": 0.6796875,
+        "return": 9.679009437561035,
+        "survival": 0.9453125,
+        "voxels": 7.46875
+      },
+      "no_map": {
+        "collection": 0.5546875,
+        "meals": 0.8125,
+        "hits": 0.765625,
+        "return": 3.860158681869507,
+        "survival": 0.546875,
+        "voxels": 8.0546875
+      },
+      "blind": {
+        "collection": 0.4921875,
+        "meals": 1.125,
+        "hits": 0.2578125,
+        "return": 4.362482070922852,
+        "survival": 0.765625,
+        "voxels": 4.046875
+      },
+      "profile": {
+        "decisions_s": 12019.246287631911,
+        "seconds": 5.111801399994874,
+        "watts": 28.968648648648653,
+        "samples": 37,
+        "mj_per_decision": 2.4101884556985973
+      },
+      "disabled": 51,
+      "damaged": {
+        "collection": 0.875,
+        "meals": 1.71875,
+        "hits": 0.765625,
+        "return": 9.127241134643555,
+        "survival": 0.859375,
+        "voxels": 8.15625
+      },
+      "retrained": {
+        "collection": 0.8671875,
+        "meals": 2.09375,
+        "hits": 0.4453125,
+        "return": 9.86727523803711,
+        "survival": 0.9140625,
+        "voxels": 6.5234375
+      }
+    },
+    {
+      "seed": 127,
+      "model": "Rewired",
+      "before": {
+        "collection": 0.046875,
+        "meals": 0.046875,
+        "hits": 11.9609375,
+        "return": -6.812432289123535,
+        "survival": 0.0,
+        "voxels": 3.4609375
+      },
+      "trained": {
+        "collection": 0.8046875,
+        "meals": 2.2265625,
+        "hits": 0.0234375,
+        "return": 9.703679084777832,
+        "survival": 0.9296875,
+        "voxels": 5.7734375
+      },
+      "no_map": {
+        "collection": 0.078125,
+        "meals": 0.078125,
+        "hits": 0.0859375,
+        "return": -1.4345283508300781,
+        "survival": 0.5234375,
+        "voxels": 4.3359375
+      },
+      "blind": {
+        "collection": 0.6328125,
+        "meals": 2.0234375,
+        "hits": 0.0,
+        "return": 7.222922325134277,
+        "survival": 0.890625,
+        "voxels": 3.2734375
+      },
+      "profile": {
+        "decisions_s": 6475.880020314763,
+        "seconds": 5.218132499983767,
+        "watts": 78.72589743589741,
+        "samples": 39,
+        "mj_per_decision": 12.156787523693328
+      },
+      "disabled": 13658,
+      "damaged": {
+        "collection": 0.7265625,
+        "meals": 2.109375,
+        "hits": 0.03125,
+        "return": 8.791170120239258,
+        "survival": 0.90625,
+        "voxels": 5.1796875
+      },
+      "retrained": {
+        "collection": 0.84375,
+        "meals": 2.171875,
+        "hits": 0.25,
+        "return": 9.523691177368164,
+        "survival": 0.8984375,
+        "voxels": 7.09375
+      }
+    }
+  ]
+}

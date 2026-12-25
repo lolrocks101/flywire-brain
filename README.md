@@ -6,6 +6,26 @@ checks the leaky integrate-and-fire neuron model. Synapse models, multi-brain
 experiments and learning benchmarks live in `brain/`, `connectome/` and
 `experiments/`. The single-brain training dispatcher is still a scaffold.
 
+## Stages 25–33 · Flying a simulated robot
+
+The robot uses a recurrent rate model of 139,144 FlyWire cells, a spatial
+map and a reward-trained controller. Across three seeds it collected food
+in **84.9%** of held-out 3D worlds. Degree-preserving rewiring reached
+**74.5%** and a conventional echo-state network reached **90.4%**.
+FlyWire used about five times the GPU board energy per decision of the
+echo-state network. Removing the map reduced FlyWire collection to 43.5%.
+
+![Food collection across five conditions and measured GPU energy per decision](results/stages25-33/summary.png)
+
+Silencing 384 selected sensory relays reduced collection to **61.5%**.
+After 512 additional training episodes with those relays disabled, the
+robot reached **76.0%**. An intact controller with equal practice reached
+**88.5%**. These results show partial recovery in simulation.
+
+Run `python -m experiments.flight_robot` with the raw v783 exports and
+CUDA to watch the saved pilot. [Protocol and reproduction](results/stages25-33/README.md)
+· [Scores](results/stages25-33/tables.md) · [Per-seed data](results/stages25-33/metrics.json)
+
 ## Stages 21–24 · Continuous foraging and cooperation
 
 The fly now uses short-range vision and local odor gradients to find two

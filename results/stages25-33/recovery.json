@@ -1,0 +1,182 @@
+[
+  {
+    "seed": 101,
+    "condition": "intact",
+    "before": {
+      "collection": 0.828125,
+      "meals": 2.2421875,
+      "hits": 0.171875,
+      "return": 8.290521621704102,
+      "survival": 0.9296875,
+      "voxels": 4.734375
+    },
+    "after": {
+      "collection": 0.9140625,
+      "meals": 2.5703125,
+      "hits": 0.3828125,
+      "return": 11.393521308898926,
+      "survival": 0.9453125,
+      "voxels": 6.03125
+    }
+  },
+  {
+    "seed": 101,
+    "condition": "random",
+    "before": {
+      "collection": 0.828125,
+      "meals": 2.1953125,
+      "hits": 0.1640625,
+      "return": 8.010271072387695,
+      "survival": 0.9375,
+      "voxels": 4.609375
+    },
+    "after": {
+      "collection": 0.8671875,
+      "meals": 2.5,
+      "hits": 0.375,
+      "return": 10.825180053710938,
+      "survival": 0.921875,
+      "voxels": 5.765625
+    }
+  },
+  {
+    "seed": 101,
+    "condition": "relay",
+    "before": {
+      "collection": 0.609375,
+      "meals": 1.703125,
+      "hits": 0.109375,
+      "return": 6.141261577606201,
+      "survival": 0.8828125,
+      "voxels": 3.1171875
+    },
+    "after": {
+      "collection": 0.7578125,
+      "meals": 2.28125,
+      "hits": 0.1484375,
+      "return": 8.1952486038208,
+      "survival": 0.9140625,
+      "voxels": 4.3984375
+    }
+  },
+  {
+    "seed": 113,
+    "condition": "intact",
+    "before": {
+      "collection": 0.8359375,
+      "meals": 2.265625,
+      "hits": 0.3125,
+      "return": 8.036162376403809,
+      "survival": 0.9140625,
+      "voxels": 4.703125
+    },
+    "after": {
+      "collection": 0.84375,
+      "meals": 2.5625,
+      "hits": 0.125,
+      "return": 9.512009620666504,
+      "survival": 0.9375,
+      "voxels": 4.109375
+    }
+  },
+  {
+    "seed": 113,
+    "condition": "random",
+    "before": {
+      "collection": 0.859375,
+      "meals": 2.2890625,
+      "hits": 0.3671875,
+      "return": 8.577998161315918,
+      "survival": 0.9296875,
+      "voxels": 5.2265625
+    },
+    "after": {
+      "collection": 0.8671875,
+      "meals": 2.5390625,
+      "hits": 0.296875,
+      "return": 9.352315902709961,
+      "survival": 0.9375,
+      "voxels": 4.46875
+    }
+  },
+  {
+    "seed": 113,
+    "condition": "relay",
+    "before": {
+      "collection": 0.609375,
+      "meals": 1.75,
+      "hits": 0.125,
+      "return": 6.033677101135254,
+      "survival": 0.875,
+      "voxels": 3.1484375
+    },
+    "after": {
+      "collection": 0.8046875,
+      "meals": 1.796875,
+      "hits": 7.921875,
+      "return": 3.9324140548706055,
+      "survival": 0.5390625,
+      "voxels": 7.390625
+    }
+  },
+  {
+    "seed": 127,
+    "condition": "intact",
+    "before": {
+      "collection": 0.8828125,
+      "meals": 2.40625,
+      "hits": 0.28125,
+      "return": 9.345510482788086,
+      "survival": 0.9453125,
+      "voxels": 5.0859375
+    },
+    "after": {
+      "collection": 0.8984375,
+      "meals": 2.1640625,
+      "hits": 1.15625,
+      "return": 10.8467435836792,
+      "survival": 0.8984375,
+      "voxels": 8.515625
+    }
+  },
+  {
+    "seed": 127,
+    "condition": "random",
+    "before": {
+      "collection": 0.859375,
+      "meals": 2.3515625,
+      "hits": 0.40625,
+      "return": 9.219762802124023,
+      "survival": 0.9140625,
+      "voxels": 5.234375
+    },
+    "after": {
+      "collection": 0.953125,
+      "meals": 2.5703125,
+      "hits": 1.34375,
+      "return": 12.484193801879883,
+      "survival": 0.921875,
+      "voxels": 8.203125
+    }
+  },
+  {
+    "seed": 127,
+    "condition": "relay",
+    "before": {
+      "collection": 0.625,
+      "meals": 1.8828125,
+      "hits": 0.09375,
+      "return": 6.875010013580322,
+      "survival": 0.8828125,
+      "voxels": 3.6640625
+    },
+    "after": {
+      "collection": 0.71875,
+      "meals": 1.65625,
+      "hits": 7.28125,
+      "return": 2.928600311279297,
+      "survival": 0.5390625,
+      "voxels": 7.0625
+    }
+  }
+]
